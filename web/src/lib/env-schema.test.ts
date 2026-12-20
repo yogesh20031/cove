@@ -7,7 +7,7 @@ const production = {
   BOOKING_MODE: 'request',
   AVAILABILITY_PROVIDER: 'mock',
   BOOKING_SINK: 'email',
-  RESEND_API_KEY: 'key',
+  BREVO_API_KEY: 'key',
   BOOKING_EMAIL_FROM: 'bookings@example.com.au',
   BOOKING_EMAIL_TO: 'front@example.com.au',
   TURNSTILE_SECRET_KEY: 'real-secret',
@@ -37,6 +37,6 @@ describe('parseEnv', () => {
   })
 
   it('needs email settings for the email sink', () => {
-    expect(() => parseEnv({ BOOKING_SINK: 'email' })).toThrow(/RESEND_API_KEY/)
+    expect(() => parseEnv({ BOOKING_SINK: 'email' })).toThrow(/BREVO_API_KEY/)
   })
 })

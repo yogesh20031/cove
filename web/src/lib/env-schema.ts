@@ -21,7 +21,7 @@ const schema = z.object({
   BOOKING_MODE: z.enum(['live', 'request']),
   AVAILABILITY_PROVIDER: z.enum(['mock', 'pms']),
   BOOKING_SINK: z.enum(['email', 'log', 'fail']),
-  RESEND_API_KEY: z.string().optional(),
+  BREVO_API_KEY: z.string().optional(),
   BOOKING_EMAIL_FROM: z.string().optional(),
   BOOKING_EMAIL_TO: z.string().optional(),
   TURNSTILE_SECRET_KEY: z.string().min(1),
@@ -44,9 +44,9 @@ export function parseEnv(source: Record<string, string | undefined>): Env {
   const problems: string[] = []
   if (
     env.BOOKING_SINK === 'email' &&
-    !(env.RESEND_API_KEY && env.BOOKING_EMAIL_FROM && env.BOOKING_EMAIL_TO)
+    !(env.BREVO_API_KEY && env.BOOKING_EMAIL_FROM && env.BOOKING_EMAIL_TO)
   ) {
-    problems.push('BOOKING_SINK=email needs RESEND_API_KEY, BOOKING_EMAIL_FROM and BOOKING_EMAIL_TO')
+    problems.push('BOOKING_SINK=email needs BREVO_API_KEY, BOOKING_EMAIL_FROM and BOOKING_EMAIL_TO')
   }
   if (production) {
     if (env.BOOKING_SINK !== 'email') problems.push('production must use BOOKING_SINK=email')

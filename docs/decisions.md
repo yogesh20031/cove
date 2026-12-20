@@ -10,6 +10,7 @@
 | Honeypot | Field named `company` | Named `hp_field` | Browser autofill fills fields called "company", which would silently drop a real patient's request |
 | Booking errors | `aria-invalid` on every radio in a group | Only `aria-describedby` on radios | ARIA 1.2 does not support `aria-invalid` on a radio; the error is still read |
 | Booking steps | Unreached step titles at 40% ink | 50% | 40% fails contrast for large text |
+| Email provider | Resend | Brevo | Asked for by the owner. Brevo has no idempotency key, so a retried send can arrive twice |
 | Acknowledgement email | Greets by first name | Only if it is a plain name, otherwise "Thanks." | The address is typed by the sender, so the form must not be able to mail someone a link |
 | Banned words | No "best" or "promise" wording (11.6) | Two approved phrases are allowed: "do our best" and Dr Okafor's quote "The best dentistry is the kind nobody notices" | Kept from the approved prototype. **The practice's Ahpra review should confirm both** |
 | Dentist page | "Principal dentist, general dentist" | "Principal dentist" | Read as a stutter; "General dentist" is stated under Registration |

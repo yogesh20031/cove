@@ -12,7 +12,7 @@ export function bookingSink(): BookingSink {
   if (env.BOOKING_SINK === 'log') return logSink
   // env-schema guarantees all three are set when the sink is 'email'.
   return emailSink({
-    apiKey: env.RESEND_API_KEY ?? '',
+    apiKey: env.BREVO_API_KEY ?? '',
     from: env.BOOKING_EMAIL_FROM ?? '',
     to: env.BOOKING_EMAIL_TO ?? '',
   })

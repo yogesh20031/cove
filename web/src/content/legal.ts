@@ -60,7 +60,7 @@ export const PRIVACY: LegalPage = {
       heading: 'Providers outside Australia',
       body: [
         [
-          'Some providers that handle this website may process data outside Australia: Vercel (hosting), Resend (email delivery) and Cloudflare (the check that keeps automated bookings out).',
+          'Some providers that handle this website may process data outside Australia: Vercel (hosting), Brevo (email delivery) and Cloudflare (the check that keeps automated bookings out).',
         ],
       ],
     },
