@@ -18,6 +18,8 @@ function index(element: HTMLElement) {
   }
 }
 
+// Revealed elements are marked with an attribute, not a class: React rewrites className on re-render
+// and would hide them again.
 export function RevealController() {
   const pathname = usePathname()
 
@@ -29,7 +31,7 @@ export function RevealController() {
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return
-          entry.target.classList.add('is-in')
+          entry.target.setAttribute('data-revealed', '')
           observer.unobserve(entry.target)
         })
       },
@@ -40,12 +42,12 @@ export function RevealController() {
       // Anything already on screen on first paint stays put rather than blinking out and back.
       const firstPass = !root.classList.contains('reveal-ready')
       document.querySelectorAll<HTMLElement>(TARGETS).forEach((element) => {
-        if (seen.has(element) || element.classList.contains('is-in')) return
+        if (seen.has(element) || element.hasAttribute('data-revealed')) return
         seen.add(element)
         index(element)
         const rect = element.getBoundingClientRect()
         const onScreen = rect.top < window.innerHeight && rect.bottom > 0
-        if (reduce || (firstPass && onScreen)) element.classList.add('is-in')
+        if (reduce || (firstPass && onScreen)) element.setAttribute('data-revealed', '')
         else observer.observe(element)
       })
       root.classList.add('reveal-ready')

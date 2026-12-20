@@ -6,19 +6,19 @@
       clip-path 1400ms cubic-bezier(0.16, 1, 0.3, 1),
       scale 1800ms cubic-bezier(0.16, 1, 0.3, 1);
   }
-  :global(.reveal-ready) .curtain:not(:global(.is-in)) img {
+  :global(.reveal-ready) .curtain:not([data-revealed]) img {
     clip-path: inset(100% 0 0 0);
     scale: 1.12;
   }
   /* The curtain replaces the generic fade for these. */
-  :global(.reveal-ready) .curtain[data-reveal]:not(:global(.is-in)) {
+  :global(.reveal-ready) .curtain[data-reveal]:not([data-revealed]) {
     opacity: 1;
     transform: none;
   }
   .late img {
     transition-delay: 250ms;
   }
-  :global(.reveal-ready) .zoom:not(:global(.is-in)) img {
+  :global(.reveal-ready) .zoom:not([data-revealed]) img {
     scale: 1.1;
   }
   .zoom img {

@@ -53,8 +53,10 @@ test.describe('treatments', () => {
     await expect(pause).toBeVisible()
     await expect
       .poll(async () => {
-        await finishTimers(page)
-        return row(page, 'Dental implants').getAttribute('aria-expanded')
+        // Look before pushing the timer on, or a slow machine skips straight past the row we want.
+        const open = await row(page, 'Dental implants').getAttribute('aria-expanded')
+        if (open !== 'true') await finishTimers(page)
+        return open
       })
       .toBe('true')
 
@@ -155,4 +157,18 @@ test('the footer light arrives and moves, and holds still with reduced motion', 
   await footer.scrollIntoViewIfNeeded()
   await expect(footer).toHaveAttribute('data-in', 'true')
   expect(await beam()).toBe('')
+})
+
+test('treatment rows stay visible after another one is opened', async ({ page }) => {
+  await page.setViewportSize(desktop)
+  await page.goto('/')
+  const list = page.locator('ol[data-reveal-group]').first()
+  await list.scrollIntoViewIfNeeded()
+  const rows = list.locator(':scope > li')
+  await expect(rows.nth(1)).toHaveCSS('opacity', '1')
+  await rows.nth(1).getByRole('button').first().click()
+  await rows.nth(2).getByRole('button').first().click()
+  // Long enough for a wrongly hidden row to finish fading out.
+  await page.waitForTimeout(1500)
+  for (let i = 0; i < 4; i += 1) await expect(rows.nth(i)).toHaveCSS('opacity', '1')
 })

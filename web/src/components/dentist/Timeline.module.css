@@ -29,10 +29,10 @@
   .list::before {
     transition: transform 1400ms var(--ease-out);
   }
-  :global(.reveal-ready) .wrap:not(:global(.is-in)) .list::before {
+  :global(.reveal-ready) .wrap:not([data-revealed]) .list::before {
     transform: scaleY(0);
   }
-  :global(.reveal-ready) .wrap[data-reveal]:not(:global(.is-in)) {
+  :global(.reveal-ready) .wrap[data-reveal]:not([data-revealed]) {
     opacity: 1;
     transform: none;
   }
@@ -52,7 +52,7 @@
     top: calc(-2rem - 4px);
   }
   @media (prefers-reduced-motion: no-preference) {
-    :global(.reveal-ready) .wrap:not(:global(.is-in)) .list::before {
+    :global(.reveal-ready) .wrap:not([data-revealed]) .list::before {
       transform: scaleX(0);
     }
   }
