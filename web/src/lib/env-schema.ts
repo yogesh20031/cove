@@ -34,13 +34,18 @@ export type Env = z.infer<typeof schema>
 export function parseEnv(source: Record<string, string | undefined>): Env {
   const production = source.VERCEL_ENV === 'production'
   // Empty strings (an unfilled .env line) count as unset.
-  const given = Object.fromEntries(Object.entries(source).filter(([, value]) => value !== undefined && value !== ''))
+  const given = Object.fromEntries(
+    Object.entries(source).filter(([, value]) => value !== undefined && value !== ''),
+  )
   const result = schema.safeParse(production ? given : { ...DEFAULTS, ...given })
   if (!result.success) throw new Error(`Invalid environment:\n${z.prettifyError(result.error)}`)
 
   const env = result.data
   const problems: string[] = []
-  if (env.BOOKING_SINK === 'email' && !(env.RESEND_API_KEY && env.BOOKING_EMAIL_FROM && env.BOOKING_EMAIL_TO)) {
+  if (
+    env.BOOKING_SINK === 'email' &&
+    !(env.RESEND_API_KEY && env.BOOKING_EMAIL_FROM && env.BOOKING_EMAIL_TO)
+  ) {
     problems.push('BOOKING_SINK=email needs RESEND_API_KEY, BOOKING_EMAIL_FROM and BOOKING_EMAIL_TO')
   }
   if (production) {
@@ -49,7 +54,10 @@ export function parseEnv(source: Record<string, string | undefined>): Env {
     if (env.BOOKING_MODE === 'live' && env.AVAILABILITY_PROVIDER !== 'pms') {
       problems.push('production BOOKING_MODE=live needs AVAILABILITY_PROVIDER=pms')
     }
-    if (env.TURNSTILE_SECRET_KEY === TURNSTILE_TEST_SECRET || env.NEXT_PUBLIC_TURNSTILE_SITE_KEY === TURNSTILE_TEST_SITE_KEY) {
+    if (
+      env.TURNSTILE_SECRET_KEY === TURNSTILE_TEST_SECRET ||
+      env.NEXT_PUBLIC_TURNSTILE_SITE_KEY === TURNSTILE_TEST_SITE_KEY
+    ) {
       problems.push('production needs real Turnstile keys')
     }
     if (env.FORM_TOKEN_SECRET === DEV_SECRET) problems.push('production needs its own FORM_TOKEN_SECRET')

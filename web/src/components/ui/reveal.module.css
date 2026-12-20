@@ -1,0 +1,27 @@
+/* A curtain lifts off the photo while it settles. Applied to the image, never the figure: a figure
+   clipped to nothing would never intersect, so it would never be revealed. */
+@media (prefers-reduced-motion: no-preference) {
+  :global(.reveal-ready) .curtain img {
+    transition:
+      clip-path 1400ms cubic-bezier(0.16, 1, 0.3, 1),
+      scale 1800ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  :global(.reveal-ready) .curtain:not(:global(.is-in)) img {
+    clip-path: inset(100% 0 0 0);
+    scale: 1.12;
+  }
+  /* The curtain replaces the generic fade for these. */
+  :global(.reveal-ready) .curtain[data-reveal]:not(:global(.is-in)) {
+    opacity: 1;
+    transform: none;
+  }
+  .late img {
+    transition-delay: 250ms;
+  }
+  :global(.reveal-ready) .zoom:not(:global(.is-in)) img {
+    scale: 1.1;
+  }
+  .zoom img {
+    transition: scale 2200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}

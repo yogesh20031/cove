@@ -1,0 +1,59 @@
+/* A rule with a gold point per milestone: down the side on phones, across the top on wide screens.
+   The line draws itself when the timeline is revealed. */
+.list::before {
+  content: '';
+  position: absolute;
+  left: 0.25rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background: var(--color-rule);
+  transform-origin: top;
+}
+.item::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0.45rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-ivory);
+  border: 1px solid var(--color-gold-text);
+}
+.founding::before {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .list::before {
+    transition: transform 1400ms var(--ease-out);
+  }
+  :global(.reveal-ready) .wrap:not(:global(.is-in)) .list::before {
+    transform: scaleY(0);
+  }
+  :global(.reveal-ready) .wrap[data-reveal]:not(:global(.is-in)) {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (min-width: 60rem) {
+  .list::before {
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+    transform-origin: left;
+  }
+  .item::before {
+    left: 0;
+    top: calc(-2rem - 4px);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.reveal-ready) .wrap:not(:global(.is-in)) .list::before {
+      transform: scaleX(0);
+    }
+  }
+}

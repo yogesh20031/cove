@@ -30,7 +30,9 @@ describe('parseEnv', () => {
 
   it('rejects dev stand-ins in production', () => {
     expect(() => parseEnv({ ...production, BOOKING_SINK: 'log' })).toThrow(/BOOKING_SINK=email/)
-    expect(() => parseEnv({ ...production, TURNSTILE_SECRET_KEY: '1x0000000000000000000000000000000AA' })).toThrow(/Turnstile/)
+    expect(() =>
+      parseEnv({ ...production, TURNSTILE_SECRET_KEY: '1x0000000000000000000000000000000AA' }),
+    ).toThrow(/Turnstile/)
     expect(() => parseEnv({ ...production, SITE_URL: 'http://example.com.au' })).toThrow(/https/)
   })
 

@@ -1,0 +1,82 @@
+/* One treatment open at a time, a gold line that fills before the next one opens, and a photo beside the
+   list that fades to match. Calm on purpose: a slow timer, paused while the pointer or focus is inside,
+   stopped for good on click. */
+
+/* The progress line sits on the row's top rule. Without the timer it simply marks the open row. */
+.progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 2px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.active .progress span {
+  transform: scaleX(1);
+}
+.autoplay .active .progress span {
+  animation: fill 7s linear both;
+  animation-play-state: paused;
+}
+.autoplay.running .active .progress span {
+  animation-play-state: running;
+}
+@keyframes fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.body {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 700ms var(--ease-out);
+}
+.inner {
+  min-height: 0;
+  overflow: hidden;
+  opacity: 1;
+  transition: opacity 700ms var(--ease-out) 250ms;
+}
+.collapsed .body {
+  grid-template-rows: 0fr;
+}
+.collapsed .inner {
+  opacity: 0;
+  transition: opacity 400ms var(--ease-out);
+}
+
+/* A gentle grade pulls the photos toward the ivory palette so strong colour doesn't shout. */
+.figure {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 900ms var(--ease-out);
+}
+.figure img {
+  object-fit: cover;
+  filter: saturate(0.78) contrast(0.96) brightness(1.02);
+  scale: 1.05;
+  transition: scale 1600ms var(--ease-out);
+}
+.shown {
+  z-index: 1;
+  opacity: 1;
+}
+.shown img {
+  scale: 1;
+}
+.lowerRight {
+  object-position: 70% 75%;
+}

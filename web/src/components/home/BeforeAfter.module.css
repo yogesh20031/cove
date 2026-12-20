@@ -1,0 +1,77 @@
+.compare {
+  --pos: 50%;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  cursor: ew-resize;
+  user-select: none;
+  touch-action: pan-y;
+  background: var(--color-navy-deep);
+}
+.image {
+  object-fit: cover;
+  pointer-events: none;
+}
+/* Demo only: "before" is the same photo graded warm and dull. A verified study uses its own photo. */
+.graded {
+  filter: sepia(0.45) saturate(0.75) brightness(0.9) contrast(0.92) hue-rotate(-6deg);
+}
+.before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+.handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 1px;
+  transform: translateX(-0.5px);
+  background: var(--color-gold);
+}
+.handle:focus-visible {
+  outline: none;
+}
+.grip {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: var(--color-gold);
+  box-shadow: 0 10px 30px -8px rgb(0 0 0 / 0.5);
+  transition: transform 300ms var(--ease-out);
+}
+.handle:focus-visible .grip {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
+}
+.compare[data-dragging] .grip {
+  transform: translate(-50%, -50%) scale(1.08);
+}
+/* After a key press the divider glides; while dragging or sweeping it follows exactly. */
+.compare:not([data-dragging], [data-sweeping]) .handle,
+.compare:not([data-dragging], [data-sweeping]) .before {
+  transition:
+    left 500ms var(--ease-out),
+    clip-path 500ms var(--ease-out);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .compare[data-sweeping] .grip {
+    animation: pulse 1300ms var(--ease-out) 2;
+  }
+}
+@keyframes pulse {
+  50% {
+    box-shadow:
+      0 0 0 10px rgb(200 169 106 / 0.18),
+      0 10px 30px -8px rgb(0 0 0 / 0.5);
+  }
+}

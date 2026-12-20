@@ -198,7 +198,10 @@
     *::before,
     *::after {
       animation: none !important;
-      transition-duration: 0.01ms !important;
+      /* Zero, not "almost zero": any duration makes a size change apply late, and code that measures
+         straight after writing a style (the footer wordmark) reads the old value. */
+      transition-duration: 0s !important;
+      transition-delay: 0s !important;
     }
   }
 }

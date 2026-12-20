@@ -1,0 +1,38 @@
+import Link from 'next/link'
+import { ChatIcon } from '@/components/icons/ChatIcon'
+import { PhoneIcon } from '@/components/icons/PhoneIcon'
+import { PRACTICE } from '@/content/practice'
+
+const cell = 'grid min-h-14 place-items-center border-l border-navy-line text-gold [&_svg]:size-5.5'
+
+export function MobileBar() {
+  return (
+    <nav
+      aria-label="Quick contact"
+      className="fixed inset-x-0 bottom-0 z-60 grid grid-cols-[1fr_3.5rem_3.5rem] border-t border-navy-line bg-navy pb-[env(safe-area-inset-bottom)] md:hidden [.menu-open_&]:hidden"
+    >
+      <Link
+        href="/book"
+        className="grid min-h-14 place-items-center bg-gold text-meta font-semibold text-navy"
+      >
+        Book a consultation
+      </Link>
+      <a
+        href={PRACTICE.whatsapp}
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp Cove Dental"
+        className={cell}
+      >
+        <ChatIcon />
+      </a>
+      <a
+        href={PRACTICE.phone.href}
+        aria-label={`Call Cove Dental on ${PRACTICE.phone.display}`}
+        className={cell}
+      >
+        <PhoneIcon />
+      </a>
+    </nav>
+  )
+}

@@ -1,0 +1,117 @@
+/* One panel open at a time; the rest squeeze to labelled strips. */
+.panels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.panel {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 0;
+  min-height: 4.5rem;
+  background: var(--color-navy-deep);
+  transition:
+    flex-grow 900ms var(--ease-out),
+    min-height 900ms var(--ease-out);
+}
+.active {
+  flex-grow: 6;
+  min-height: 24rem;
+}
+.panel img {
+  object-fit: cover;
+  filter: saturate(0.7) brightness(0.55);
+  scale: 1.08;
+  transition:
+    filter 900ms var(--ease-out),
+    scale 1400ms var(--ease-out);
+}
+.active img {
+  filter: none;
+  scale: 1;
+}
+.panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(10 22 38 / 0.85), rgb(10 22 38 / 0) 55%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 600ms var(--ease-out);
+}
+.active::after {
+  opacity: 1;
+}
+.button {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  text-align: left;
+}
+.active .button {
+  cursor: default;
+}
+.button:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: -4px;
+}
+.tab {
+  transition: opacity 400ms var(--ease-out);
+}
+.active .tab {
+  opacity: 0;
+}
+.caption {
+  position: absolute;
+  left: 1.5rem;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 500ms var(--ease-out),
+    transform 700ms var(--ease-out);
+}
+.active .caption {
+  opacity: 1;
+  transform: none;
+  transition-delay: 350ms;
+}
+.panel:not(.active):hover img {
+  filter: saturate(0.85) brightness(0.7);
+}
+
+@media (min-width: 60rem) {
+  .panels {
+    flex-direction: row;
+    height: clamp(28rem, 42vw, 36rem);
+  }
+  .panel {
+    min-height: 0;
+    min-width: 4.75rem;
+  }
+  .active {
+    min-height: 0;
+  }
+  .panel:not(.active):hover {
+    flex-grow: 1.35;
+  }
+  .button {
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 0 1.75rem;
+  }
+  .tab {
+    writing-mode: vertical-rl;
+    rotate: 180deg;
+    white-space: nowrap;
+  }
+  .caption {
+    left: 2rem;
+    bottom: 2rem;
+  }
+}
