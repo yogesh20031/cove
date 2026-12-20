@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+@import '../styles/motion.css';
+
+/* Tokens copied from the prototype's :root. See ../../prototype/styles.css and ../../DESIGN.md. */
+@theme {
+  /* Only the brand palette exists, so an off-brand utility fails loudly. */
+  --color-*: initial;
+  --color-navy: #0f1e33;
+  --color-navy-deep: #0a1626;
+  --color-navy-hover: #1a2d47;
+  --color-navy-line: rgb(200 169 106 / 0.28);
+  --color-gold: #c8a96a; /* lines, icons, primary button, selected states. Never text on ivory. */
+  --color-gold-soft: #dcc59a;
+  --color-gold-text: #8a6a2e; /* 4.7:1 on ivory; retinted per tone below */
+  --color-ivory: #faf7f2;
+  --color-sand: #f2ece2;
+  --color-paper: #ffffff;
+  --color-ink: #0f1e33;
+  --color-ink-soft: #3d4a5c;
+  --color-rule: rgb(15 30 51 / 0.14);
+  --color-on-navy: #faf7f2;
+  --color-on-navy-soft: rgb(250 247 242 / 0.74);
+  --color-on-navy-label: #e9dfcc;
+  --color-error: #a3402a; /* validation on light grounds */
+  --color-error-blush: #f3b9a6; /* validation on navy */
+
+  --font-display: var(--font-cormorant), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans: var(--font-manrope), 'Helvetica Neue', Arial, sans-serif;
+
+  /* Small sizes set no line height, so they inherit the body's 1.65. */
+  --text-micro: 0.75rem;
+  --text-caption: 0.8rem;
+  --text-label: 0.85rem;
+  --text-small: 0.9rem;
+  --text-meta: 0.95rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.65;
+  --text-lead: 1.05rem;
+  --text-large: 1.1rem;
+  --text-lede: clamp(1.05rem, 1.3vw, 1.2rem);
+
+  --text-price: clamp(1.3rem, 1.8vw, 1.5rem);
+  --text-price--line-height: 1.2;
+  --text-title: clamp(1.6rem, 2.2vw, 2rem);
+  --text-title--line-height: 1.1;
+  --text-tx: clamp(1.7rem, 2.6vw, 2.3rem);
+  --text-tx--line-height: 1.1;
+  --text-quote: clamp(1.6rem, 2.4vw, 2.1rem);
+  --text-quote--line-height: 1.3;
+  --text-headline: clamp(2.5rem, 5vw, 4.25rem);
+  --text-headline--line-height: 1.02;
+  --text-visit: clamp(2.75rem, 5.6vw, 4.75rem);
+  --text-visit--line-height: 1.02;
+  --text-page-title: clamp(3rem, 7vw, 5.5rem);
+  --text-page-title--line-height: 0.98;
+  --text-display: clamp(3.25rem, 8.2vw, 6rem);
+  --text-display--line-height: 0.98;
+
+  --spacing-gutter: clamp(1.25rem, 4vw, 3rem);
+  --spacing-section: clamp(5rem, 11vw, 9.5rem);
+  --spacing-section-head: clamp(3rem, 6vw, 5rem);
+  --spacing-header: 84px;
+  --spacing-page-top: calc(84px + clamp(2.5rem, 6vw, 4.5rem));
+  --spacing-icon: 1.1em;
+  --container-wrap: 82.5rem;
+  --container-wrap-wide: 92.5rem;
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 45rem;
+  --breakpoint-lg: 60rem;
+  --breakpoint-xl: 70rem;
+  --breakpoint-2xl: 90rem;
+
+  /* One curve for every transition. */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --tracking-button: 0.01em;
+}
+
+@utility wrap {
+  width: min(100% - 2 * var(--spacing-gutter), var(--container-wrap));
+  margin-inline: auto;
+}
+@utility wrap-wide {
+  width: min(100% - 2 * var(--spacing-gutter), var(--container-wrap-wide));
+  margin-inline: auto;
+}
+@utility serif {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+@utility link-underline {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  transition: text-decoration-color 250ms var(--ease-out);
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+/* The gold button's light sweep. */
+@utility shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.45) 50%, transparent 65%);
+    transform: translateX(-110%);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover::after {
+      transform: translateX(110%);
+      transition: transform 900ms var(--ease-out);
+    }
+  }
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--spacing-header);
+    scrollbar-color: var(--color-gold) var(--color-navy);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    overflow-x: clip; /* parallax photos sit past the gutter on purpose */
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    color: var(--color-ink);
+    background: var(--color-ivory);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body.menu-open {
+    overflow: hidden;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-navy);
+  }
+  * {
+    caret-color: var(--color-gold-text);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-navy);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-gold);
+    border: 3px solid var(--color-navy);
+    border-radius: 10px;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-text);
+    outline-offset: 3px;
+  }
+
+  /* Section materials retint the semantic tokens, so one utility class reads correctly on any ground. */
+  [data-tone='ivory'],
+  [data-tone='sand'] {
+    --color-ink: #0f1e33;
+    --color-ink-soft: #3d4a5c;
+    --color-rule: rgb(15 30 51 / 0.14);
+    --color-gold-text: #8a6a2e;
+  }
+  [data-tone='sand'] {
+    --color-gold-text: #795b23; /* 5.4:1 on sand */
+  }
+  [data-tone='navy'],
+  [data-tone='navy-deep'] {
+    --color-ink: #faf7f2;
+    --color-ink-soft: rgb(250 247 242 / 0.74);
+    --color-rule: rgb(200 169 106 / 0.28);
+    --color-gold-text: #c8a96a;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
