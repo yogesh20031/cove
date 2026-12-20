@@ -5,19 +5,21 @@ colors:
   navy: "#0f1e33"
   navy-deep: "#0a1626"
   navy-line: "rgb(200 169 106 / 0.28)"
-  charcoal: "#1c1c1e"
+  navy-hover: "#1a2d47"
   gold: "#c8a96a"
   gold-soft: "#dcc59a"
   gold-text: "#8a6a2e"
   gold-text-sand: "#795b23"
   ivory: "#faf7f2"
   sand: "#f2ece2"
+  paper: "#ffffff"
   ink: "#0f1e33"
   ink-soft: "#3d4a5c"
   on-navy: "#faf7f2"
   on-navy-soft: "rgb(250 247 242 / 0.74)"
   on-navy-label: "#e9dfcc"
   rule: "rgb(15 30 51 / 0.14)"
+  error: "#a3402a"
   error-blush: "#f3b9a6"
 typography:
   display:
@@ -102,19 +104,19 @@ components:
     typography: "{typography.button}"
   input-underline:
     backgroundColor: "transparent"
-    textColor: "{colors.on-navy}"
+    textColor: "{colors.ink}"
     typography: "{typography.body}"
     rounded: "{rounded.none}"
     padding: "0.85rem 0"
   chip:
-    backgroundColor: "transparent"
-    textColor: "{colors.on-navy}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.none}"
     padding: "0.5rem 1rem"
     height: "2.75rem"
   chip-selected:
-    backgroundColor: "{colors.gold}"
-    textColor: "{colors.navy}"
+    backgroundColor: "{colors.navy}"
+    textColor: "{colors.on-navy}"
   slots-panel:
     backgroundColor: "{colors.navy}"
     textColor: "{colors.on-navy}"
@@ -139,14 +141,14 @@ components:
 
 **Creative North Star: "The Studio on the Water"**
 
-Cove Dental reads as a private studio by the sea at dusk, not a clinic. Night-sea navy owns whole regions of the page (the hero, the smile study, booking, the menu sheet), ivory owns the reading sections, a sand tint of ivory marks the experience band, and charcoal closes the page in the footer. Colour arrives in large territories, never as scattered cards; a section is one material from edge to edge.
+Cove Dental reads as a private studio by the sea at dusk, not a clinic. Night-sea navy owns whole regions of the page (the hero, the smile study, the visit band, the menu sheet, the footer), ivory owns the reading sections and the booking form, and a sand tint of ivory marks the experience band. Colour arrives in large territories, never as scattered cards; a section is one material from edge to edge.
 
 Champagne gold is jewellery, not paint. It draws the 1px rules, the icons, the selected chip, the comparison grip and the one primary button. Cormorant Garamond carries the voice at display scale; Manrope stays small, calm and legible underneath it. Corners are square, photography runs full-bleed, and depth comes from the sea photography and the navy washes over it rather than from stacked surfaces.
 
 Density is low and deliberate: long section padding, lists divided by hairlines instead of boxed into cards, and one action per region. Motion is slow and settling, a single long ease-out curve that lets things arrive and rest. The visual anti-reference is the category default: the teal split hero with a dental chair, a stock smile and a row of icon cards. No clinical imagery anywhere.
 
 **Key Characteristics:**
-- Whole-region colour: navy, ivory, sand and charcoal bands, never colour-filled cards on ivory.
+- Whole-region colour: navy, ivory and sand bands; the booking summary is the one navy panel on ivory.
 - Champagne gold only for hairlines, icons, selected states and the primary button.
 - Cormorant Garamond 500 at display scale over small, calm Manrope.
 - Square corners; circles only for the grip, the success mark and the logo mark.
@@ -159,16 +161,16 @@ Density is low and deliberate: long section padding, lists divided by hairlines 
 A night-sea and ivory palette with a single champagne accent that behaves like a fine line rather than a fill.
 
 ### Primary
-- **Champagne Gold** (`gold`): the one accent. Primary button fill, 1px rules on navy (as `navy-line` at 28% alpha), icons, the comparison handle and grip, selected chips, the checked consent box, the success ring, text selection and the scrollbar thumb. Used as text only on navy, where it passes contrast.
+- **Champagne Gold** (`gold`): the one accent. Primary button fill, 1px rules on navy (as `navy-line` at 28% alpha), icons, the comparison handle and grip, the chosen option's mark, the consent tick, the success ring, text selection and the scrollbar thumb. Used as text only on navy, where it passes contrast.
 - **Pale Champagne** (`gold-soft`): hover fill for the gold button. Nothing else.
 - **Antique Gold Ink** (`gold-text`): the gold that may be read on ivory (4.7:1). Text links, treatment meta, dentist role, credential terms, journey numerals, amenity icons, the fund-point dash, and the focus ring on light grounds.
-- **Antique Gold Ink, Sand** (`gold-text-sand`): the same role, deepened to 5.4:1 for the sand band. Scoped to that band only.
+- **Antique Gold Ink, Sand** (`gold-text-sand`): the same role, deepened to 5.4:1 for the sand band. The `gold-text` token is retinted to it inside that band only.
 
 ### Neutral
-- **Night-Sea Navy** (`navy`): the dominant dark. Owns the hero, smile study, booking and visit band, the solid header, the menu sheet, the mobile contact bar, and image captions. Also the text colour on gold.
+- **Night-Sea Navy** (`navy`): the dominant dark. Owns the hero, smile study, visit band, solid header, menu sheet, mobile contact bar and footer; the booking summary; selected chips and options; image captions. Also the text colour on gold. `navy-hover` is the hover fill of navy buttons.
 - **Deep Tide** (`navy-deep`): the base of every navy wash over photography (as alpha gradients) and the empty ground behind the comparison images.
 - **Gold Hairline on Navy** (`navy-line`): every divider, panel border and outline-button stroke on navy.
-- **Harbour Charcoal** (`charcoal`): the footer only. It ends the page in a different dark so the last navy band reads as the booking room, not the floor.
+- **Paper** (`paper`): the fill of an unchosen booking option, so it reads as pressable on ivory.
 - **Warm Ivory** (`ivory`): page background and every reading section, including the dentist. Also the light text colour on dark (`on-navy`).
 - **Sand** (`sand`): the experience band only; a tint of ivory that separates the journey from the sections around it without introducing a new hue.
 - **Ink** (`ink`): body and heading text on ivory; the same value as navy, so type on ivory is the sea's own colour.
@@ -176,10 +178,10 @@ A night-sea and ivory palette with a single champagne accent that behaves like a
 - **Ivory Mist** (`on-navy-soft`): secondary text on navy: ledes, notes, hints, footer links at rest.
 - **Shell** (`on-navy-label`): small labels on navy (field labels, the header's emergency label, the menu-sheet phone). Champagne is too thin at label size, so labels stay ivory-family.
 - **Ink Rule** (`rule`): every hairline divider on ivory and sand.
-- **Coral Blush** (`error-blush`): field errors and invalid borders on navy. The only non-world hue, reserved for validation.
+- **Brick** (`error`) and **Coral Blush** (`error-blush`): validation on light and navy grounds. The only non-world hues.
 
 ### Named Rules
-**The Region Rule.** A colour owns a whole band, edge to edge. Navy, ivory, sand and charcoal are section materials; nothing on ivory gets a navy or gold filled card to make it stand out.
+**The Region Rule.** A colour owns a whole band, edge to edge. Navy, ivory and sand are section materials; nothing on ivory gets a navy or gold filled card to make it stand out. The one exception is the booking summary, which follows the form down the page.
 
 **The Jewellery Rule.** Champagne gold appears as lines, icons, the selected state and the one primary button per region. It is never a background band, never body copy, and never text on ivory; on light grounds use `gold-text` (or `gold-text-sand` inside the sand band).
 
@@ -213,18 +215,17 @@ Numerals in slots, fees, hours, chips and step numbers use tabular figures; Corm
 
 Content sits in a centred wrap (`wrap`, with `gutter` on each side); the header, hero content and hero panel use the wider `wrap-wide`. Sections are full-bleed colour bands with `section` vertical padding, so the bands themselves are the layout's large rhythm. Section heads stack on mobile and become a two-column pair (heading left, intro right, aligned to the bottom) from 900px, with `section-head` space before the content.
 
-Two-column sections use asymmetric minmax splits rather than equal halves: smile study 0.8fr / 1.6fr, dentist 1fr / 1.05fr with a sticky text column, fees 0.9fr / 1.1fr, booking 1.15fr / 0.85fr. The experience photos overlap on a 12-column grid, the second image framed by a 10px sand border.
+Two-column sections use asymmetric minmax splits rather than equal halves, for example the treatment list against its stage (1.4fr / 0.8fr) and the booking form against its summary (1.5fr / 0.75fr, the summary sticky).
 
 The inner rhythm repeats a small set of steps: 1.75rem between form rows and around panels (`row`), 1.25rem for stacked heads and minor gaps (`stack`), 2.5rem before and after definition lists, and 3 to 6rem between grid columns as the viewport grows.
 
-The fixed header is `header` tall and is the scroll-padding offset. Below 720px a fixed bottom contact bar (book, call, chat) keeps emergency one tap away; from 720px the phone and book button move into the header; from 1120px the five-link nav replaces the menu sheet.
+The fixed header is `header` tall and is the scroll-padding offset. Below 720px (`md`) a fixed bottom contact bar (book, chat, call) keeps emergency one tap away, and `/book` swaps in its own bar below 960px; from 720px the phone and book button are in the header; from 1120px (`xl`) the nav replaces the menu sheet. Breakpoints: 40, 45, 60, 70 and 90rem.
 
 ## Elevation & Depth
 
 Flat by default. Depth comes from photography and navy washes (bottom, left and top gradients of `navy-deep` at 10 to 94% alpha), and from the alternation of section materials. Panels on photography (the slots panel, image captions) are near-opaque navy with a gold hairline, not lifted cards. The header begins as a navy-to-transparent gradient and turns solid navy with a 1px gold hairline beneath it once scrolled.
 
 ### Shadow Vocabulary
-- **Floating preview** (`box-shadow: 0 24px 60px -20px rgb(15 30 51 / 0.45)`): the treatment image that follows the cursor over the treatment list.
 - **Grip lift** (`box-shadow: 0 10px 30px -8px rgb(0 0 0 / 0.5)`): the comparison slider's gold grip, so it separates from the photograph.
 - **Header hairline** (`box-shadow: 0 1px 0 var(--navy-line)`): the solid header's bottom rule.
 
@@ -253,33 +254,42 @@ Confident, flat and square; the one gold object in a region.
 - **Style:** `gold-text` on ivory (`gold` on navy), weight 600, 1px underline at 0.35em offset in 40% of the link colour, becoming solid on hover.
 
 ### Chips
-- **Style:** square, 1px ivory border at 28% alpha, `on-navy` text, 2.75rem minimum height, tabular figures. Day chips stack a small uppercase weekday abbreviation over the date.
-- **State:** hover turns the border gold; selected fills `gold` with `navy` text; disabled drops to 35% text and is struck through. Horizontally scrolling rows snap.
+- **Style:** square, `paper` fill with a 1px `rule` border, 3rem minimum height, tabular figures. Day chips stack a small uppercase weekday over a serif date and the number free.
+- **State:** hover darkens the border; selected fills `navy` with `on-navy` text; taken drops to 45% ink and is struck through.
 
 ### Inputs / Fields
-- **Style:** transparent, bottom border only (ivory at 35%), square, 0.85rem vertical padding, `body` type in `on-navy`. Labels above in `label` type, Shell colour; hints in `on-navy-soft`; "Optional" set inline in weight 500.
-- **Focus:** the bottom rule turns gold, with a 1px gold underline shadow on keyboard focus.
-- **Error:** bottom rule and message in `error-blush`.
-- **Consent checkbox:** 1.25rem square, ivory 50% border, fills gold with a navy tick when checked.
+- **Style:** transparent, bottom border only (ink at 30%), square, `lead` type in `ink`, with a floating label in `gold-text` once filled.
+- **Focus:** the bottom rule turns navy, with a 1px navy underline shadow.
+- **Error:** bottom rule and message in `error`.
+- **Consent checkbox:** 1.25rem square, ink 40% border, fills navy with a gold tick when checked.
 
 ### Navigation
 - **Desktop:** five links at 0.9rem in `on-navy-soft`, brightening to `on-navy` on hover; visible phone with a Shell "Dental emergency?" label; small gold button.
 - **Mobile:** a "Menu" toggle whose two 1px bars rotate into a cross; a full-height navy sheet with Cormorant links at 2.25rem divided by gold hairlines, a full-width gold button and the emergency phone at its foot.
-- **Mobile contact bar:** fixed bottom bar below 720px: a gold "Book" cell and two 3.5rem icon cells divided by gold hairlines.
+- **Mobile contact bar:** fixed bottom bar below 720px: a gold "Book a consultation" cell and two 3.5rem icon cells divided by gold hairlines.
 
 ### Open Slots Panel (signature)
-A near-opaque navy panel (92%) with a gold hairline, bottom-right of the hero. Title in Cormorant, a note in `on-navy-soft`, then rows of day, time (tabular, 600) and a gold arrow, each divided by a gold hairline and turning gold on hover. Selecting a row carries that slot into the booking form's chips.
+A near-opaque navy panel (92%) with a gold hairline, bottom-right of the hero. Title in Cormorant, a note in `on-navy-soft`, then rows of day, time (tabular, 600) and a gold arrow, each divided by a gold hairline and turning gold on hover. Selecting a row opens `/book` with that slot chosen.
 
 ### Smile Comparison (signature)
 A 16:10 image with a before layer clipped by a 1px gold handle. The grip is a 3.25rem navy circle with a 1px gold ring and gold grip icon; it scales to 1.08 while dragging and the handle eases back over 500ms when released. Before/After tags are small uppercase tracked labels (0.75rem, 600, 0.16em) on 72% navy.
 
-### Treatment List (signature)
-A hairline-divided list in which each treatment name is a Cormorant line. On fine pointers, hovering the list dims the other names to 35% ink while the hovered name slides 0.6rem right and its arrow moves up-right; a 4:5 preview image follows the cursor.
+### Treatment Feature (signature)
+A hairline-divided list of Cormorant treatment names beside a large stage image. One row is open at a time and the stage follows it. On wide screens the rows open in turn, with a gold line filling as the timer; the timer waits under the pointer or keyboard focus, stops once the visitor chooses, and has a Pause control. No timer on phones or with reduced motion.
+
+### Studio Gallery
+Photographs of the studio as tall slices; the chosen one widens. Click, tap or arrow keys.
+
+### Booking Steps
+Three numbered hairline rows on ivory (visit, time, details). The open one expands; a finished one keeps its answer and a "Change" link; one not yet reached is at 50% ink. The navy summary sits beside them, and below 960px a bottom bar carries the choice and the next action.
+
+### Footer Wordmark
+A midnight navy close crossed by a slow shaft of champagne light, with "Cove" set across the full column in letters that catch the same light. It holds still with reduced motion. Adapted from the 21st.dev "Beam Wordmark Footer" (Kedhareswer, MIT).
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** give each section one material (navy, ivory, sand or charcoal) edge to edge, and change material between neighbouring bands.
+- **Do** give each section one material (navy, ivory or sand) edge to edge, and change material between neighbouring bands.
 - **Do** use `gold-text` for any gold you expect to be read on ivory, and `gold-text-sand` inside the sand band.
 - **Do** separate list items with 1px rules above and below (`rule` on light, `navy-line` on navy).
 - **Do** keep corners square; use a full circle only for a grip, a status ring or the logo mark.

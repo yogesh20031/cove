@@ -27,6 +27,8 @@ jobs:
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium webkit
       - run: pnpm test:e2e
+      # Warns on pull requests, fails on main (see lighthouserc.cjs).
+      - run: pnpm dlx @lhci/cli@0.15 autorun
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

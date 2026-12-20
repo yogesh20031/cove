@@ -10,7 +10,7 @@ const server = (port: number, env: Record<string, string>) => ({
 
 export default defineConfig({
   testDir: './e2e',
-  testIgnore: 'parity.spec.ts',
+  testIgnore: process.env.PARITY ? [] : ['parity.spec.ts'],
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,

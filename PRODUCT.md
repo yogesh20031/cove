@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Phase 1: static HTML/CSS/JS prototype with mock data (`prototype/`). Phase 2: Next.js 16 App Router, Tailwind, with the backend (booking, enquiries) in Next.js route handlers / Server Actions validated with Zod. Chosen by the user.
+Next.js 16 App Router (Cache Components), React 19.2, Tailwind v4, TypeScript, in `web/`. Booking goes through one Server Action validated with Zod and is delivered by email; there is no database. The static prototype in `prototype/` stays as the visual reference. Chosen by the user.
 
 ## Users
 
@@ -45,4 +45,4 @@ None real yet. The dentist, credentials, prices, slots, address, phone and all p
 
 ## Accessibility & Inclusion
 
-WCAG 2.1 AA. Reduced-motion respected.
+WCAG 2.2 AA. Reduced motion respected.

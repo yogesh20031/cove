@@ -1,0 +1,18 @@
+export const ROUTES = [
+  '/',
+  '/treatments',
+  '/treatments/porcelain-veneers',
+  '/treatments/dental-implants',
+  '/treatments/invisalign',
+  '/treatments/teeth-whitening',
+  '/everyday-care',
+  '/emergency',
+  '/our-dentist',
+  '/the-experience',
+  '/fees',
+  '/questions',
+  '/visit',
+  '/privacy',
+  '/accessibility',
+  '/book',
+] as const
