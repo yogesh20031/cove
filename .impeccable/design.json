@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "title": "Design System: Cove Dental",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "neutral",
+        "displayName": "Night-Sea Navy",
+        "canonical": "#0f1e33",
+        "tonalRamp": [
+          "#161d28",
+          "#24354c",
+          "#30507d",
+          "#386bb2",
+          "#5f8bc9",
+          "#93add2",
+          "#c2cfe1",
+          "#eceff4"
+        ],
+        "cssVar": "--navy",
+        "tailwind": "--color-navy"
+      },
+      "navy-deep": {
+        "role": "neutral",
+        "displayName": "Deep Tide",
+        "canonical": "#0a1626",
+        "tonalRamp": [
+          "#151d28",
+          "#22354e",
+          "#2e5180",
+          "#346cb6",
+          "#5b8ccc",
+          "#91aed4",
+          "#c1cfe2",
+          "#ebeff4"
+        ],
+        "cssVar": "--navy-deep",
+        "tailwind": "--color-navy-deep"
+      },
+      "navy-line": {
+        "role": "neutral",
+        "displayName": "Gold Hairline on Navy",
+        "canonical": "rgb(200 169 106 / 0.28)",
+        "tonalRamp": [
+          "#262117",
+          "#493e27",
+          "#776236",
+          "#a98742",
+          "#c1a367",
+          "#cdbc98",
+          "#ded6c4",
+          "#f3f1ec"
+        ],
+        "cssVar": "--navy-line",
+        "tailwind": "--color-navy-line"
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Harbour Charcoal",
+        "canonical": "#1c1c1e",
+        "tonalRamp": [
+          "#1e1e1f",
+          "#373739",
+          "#545459",
+          "#717179",
+          "#919197",
+          "#b0b0b5",
+          "#d0d0d2",
+          "#efeff0"
+        ],
+        "cssVar": "--charcoal",
+        "tailwind": "--color-charcoal"
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Champagne Gold",
+        "canonical": "#c8a96a",
+        "tonalRamp": [
+          "#262117",
+          "#493e27",
+          "#776236",
+          "#a98742",
+          "#c1a367",
+          "#cdbc98",
+          "#ded6c4",
+          "#f3f1ec"
+        ],
+        "cssVar": "--gold",
+        "tailwind": "--color-gold"
+      },
+      "gold-soft": {
+        "role": "primary",
+        "displayName": "Pale Champagne",
+        "canonical": "#dcc59a",
+        "tonalRamp": [
+          "#272117",
+          "#4a3e26",
+          "#796135",
+          "#ab863f",
+          "#c3a265",
+          "#cfbb96",
+          "#dfd5c3",
+          "#f3f1ec"
+        ],
+        "cssVar": "--gold-soft",
+        "tailwind": "--color-gold-soft"
+      },
+      "gold-text": {
+        "role": "primary",
+        "displayName": "Antique Gold Ink",
+        "canonical": "#8a6a2e",
+        "tonalRamp": [
+          "#272116",
+          "#4b3e25",
+          "#7a6134",
+          "#ad863d",
+          "#c4a363",
+          "#d0bb95",
+          "#dfd5c3",
+          "#f3f1ec"
+        ],
+        "cssVar": "--gold-text",
+        "tailwind": "--color-gold-text"
+      },
+      "gold-text-sand": {
+        "role": "primary",
+        "displayName": "Antique Gold Ink, Sand",
+        "canonical": "#795b23",
+        "tonalRamp": [
+          "#282115",
+          "#4d3e24",
+          "#7d6230",
+          "#b38838",
+          "#c9a45f",
+          "#d3bc92",
+          "#e1d6c2",
+          "#f4f1ec"
+        ],
+        "cssVar": "--gold-text-sand",
+        "tailwind": "--color-gold-text-sand"
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Warm Ivory",
+        "canonical": "#faf7f2",
+        "tonalRamp": [
+          "#262017",
+          "#493c28",
+          "#765e38",
+          "#a78244",
+          "#bf9f69",
+          "#ccb999",
+          "#ded4c5",
+          "#f3f1ec"
+        ],
+        "cssVar": "--ivory",
+        "tailwind": "--color-ivory"
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Sand",
+        "canonical": "#f2ece2",
+        "tonalRamp": [
+          "#252018",
+          "#463c2a",
+          "#715d3c",
+          "#a0804b",
+          "#b99d6f",
+          "#c9b89c",
+          "#dcd4c6",
+          "#f2f0ed"
+        ],
+        "cssVar": "--sand",
+        "tailwind": "--color-sand"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0f1e33",
+        "tonalRamp": [
+          "#161d28",
+          "#24354c",
+          "#30507d",
+          "#386bb2",
+          "#5f8bc9",
+          "#93add2",
+          "#c2cfe1",
+          "#eceff4"
+        ],
+        "cssVar": "--ink",
+        "tailwind": "--color-ink"
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#3d4a5c",
+        "tonalRamp": [
+          "#1b1e22",
+          "#313740",
+          "#495465",
+          "#5f728c",
+          "#8091a8",
+          "#a7b1be",
+          "#cbd0d7",
+          "#eeeff1"
+        ],
+        "cssVar": "--ink-soft",
+        "tailwind": "--color-ink-soft"
+      },
+      "on-navy": {
+        "role": "neutral",
+        "displayName": "Warm Ivory (on navy)",
+        "canonical": "#faf7f2",
+        "tonalRamp": [
+          "#262017",
+          "#493c28",
+          "#765e38",
+          "#a78244",
+          "#bf9f69",
+          "#ccb999",
+          "#ded4c5",
+          "#f3f1ec"
+        ],
+        "cssVar": "--on-navy",
+        "tailwind": "--color-on-navy"
+      },
+      "on-navy-soft": {
+        "role": "neutral",
+        "displayName": "Ivory Mist",
+        "canonical": "rgb(250 247 242 / 0.74)",
+        "tonalRamp": [
+          "#262017",
+          "#493c28",
+          "#765e38",
+          "#a78244",
+          "#bf9f69",
+          "#ccb999",
+          "#ded4c5",
+          "#f3f1ec"
+        ],
+        "cssVar": "--on-navy-soft",
+        "tailwind": "--color-on-navy-soft"
+      },
+      "on-navy-label": {
+        "role": "neutral",
+        "displayName": "Shell",
+        "canonical": "#e9dfcc",
+        "tonalRamp": [
+          "#252118",
+          "#473d29",
+          "#735f3b",
+          "#a28349",
+          "#baa06d",
+          "#caba9b",
+          "#dcd5c6",
+          "#f3f1ed"
+        ],
+        "cssVar": "--on-navy-label",
+        "tailwind": "--color-on-navy-label"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Ink Rule",
+        "canonical": "rgb(15 30 51 / 0.14)",
+        "tonalRamp": [
+          "#161d28",
+          "#24354c",
+          "#30507d",
+          "#386bb2",
+          "#5f8bc9",
+          "#93add2",
+          "#c2cfe1",
+          "#eceff4"
+        ],
+        "cssVar": "--rule",
+        "tailwind": "--color-rule"
+      },
+      "error-blush": {
+        "role": "error",
+        "displayName": "Coral Blush",
+        "canonical": "#f3b9a6",
+        "tonalRamp": [
+          "#2b1812",
+          "#542a1c",
+          "#8c3c21",
+          "#ca4a20",
+          "#de6f4a",
+          "#df9c86",
+          "#e7c6bc",
+          "#f5edea"
+        ],
+        "cssVar": "--error-blush",
+        "tailwind": "--color-error-blush"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only.",
+        "tailwind": "--font-display"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (h2)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3, journey step names, slots panel title."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "The dentist's pull quote, with a 1px gold left rule."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running copy; measures 28 to 34rem.",
+        "tailwind": "--font-body"
+      },
+      "body-lede": {
+        "displayName": "Body Lede",
+        "purpose": "Section intros and smile-study copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, credential terms, treatment meta, journey numerals. Sentence case."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons and text links."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-preview",
+        "value": "0 24px 60px -20px rgb(15 30 51 / 0.45)",
+        "purpose": "Cursor-following treatment preview image."
+      },
+      {
+        "name": "grip-lift",
+        "value": "0 10px 30px -8px rgb(0 0 0 / 0.5)",
+        "purpose": "Comparison grip separating from the photograph."
+      },
+      {
+        "name": "header-hairline",
+        "value": "0 1px 0 rgb(200 169 106 / 0.28)",
+        "purpose": "Bottom rule of the solid header."
+      },
+      {
+        "name": "input-focus-line",
+        "value": "0 1px 0 0 #c8a96a",
+        "purpose": "Keyboard-focus underline on booking inputs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and the hero drift. Tailwind: --ease-out."
+      },
+      {
+        "name": "duration-quick",
+        "value": "200ms",
+        "purpose": "Colour and border changes on links, chips, inputs, slots."
+      },
+      {
+        "name": "duration-base",
+        "value": "250ms",
+        "purpose": "Button fill, button press, icon nudge, link underline."
+      },
+      {
+        "name": "duration-settle",
+        "value": "300ms",
+        "purpose": "Preview fade, grip scale, menu bars."
+      },
+      {
+        "name": "duration-glide",
+        "value": "500ms",
+        "purpose": "Treatment name slide, preview travel, comparison handle return."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 700ms, translateY(24px) 900ms, 90ms stagger",
+        "purpose": "Scroll reveal of sections and journey steps."
+      },
+      {
+        "name": "hero-drift",
+        "value": "scale(1.08) to scale(1) over 24s",
+        "purpose": "One-time slow settle of the hero photograph."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation none; transitions 0.01ms",
+        "purpose": "Applied under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "field-row",
+        "value": "640px"
+      },
+      {
+        "name": "header-actions",
+        "value": "720px"
+      },
+      {
+        "name": "two-column",
+        "value": "900px"
+      },
+      {
+        "name": "hero-split",
+        "value": "960px"
+      },
+      {
+        "name": "wide-grid",
+        "value": "1000px"
+      },
+      {
+        "name": "booking-split",
+        "value": "1080px"
+      },
+      {
+        "name": "full-nav",
+        "value": "1120px"
+      }
+    ],
+    "tailwindMapping": {
+      "note": "Colour keys map 1:1 to Tailwind v4 @theme --color-<key>; fonts to --font-display / --font-body; spacing keys gutter, section, section-head, row, stack to --spacing-<key>; wrap and wrap-wide to --container-<key>; header to --spacing-header; ease-out to --ease-out."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single gold action per region: book a consultation.",
+      "html": "<button class=\"ds-btn-gold\">Book a consultation <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-btn-gold{display:inline-flex;align-items:center;gap:0.6rem;min-height:3.25rem;padding:0 1.75rem;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.95rem;font-weight:600;letter-spacing:0.01em;background:var(--gold, #c8a96a);color:var(--navy, #0f1e33);border:1px solid transparent;border-radius:0;cursor:pointer;transition:background-color 250ms cubic-bezier(0.16, 1, 0.3, 1),transform 250ms cubic-bezier(0.16, 1, 0.3, 1)} .ds-btn-gold svg{transition:transform 250ms cubic-bezier(0.16, 1, 0.3, 1)} .ds-btn-gold:hover{background:var(--gold-soft, #dcc59a)} .ds-btn-gold:hover svg{transform:translate(2px,-2px)} .ds-btn-gold:active{transform:translateY(1px)} .ds-btn-gold:focus-visible{outline:2px solid var(--gold-text, #8a6a2e);outline-offset:3px}"
+    },
+    {
+      "name": "Small Button",
+      "kind": "button",
+      "refersTo": "button-primary-sm",
+      "description": "Header booking button.",
+      "html": "<button class=\"ds-btn-gold-sm\">Book</button>",
+      "css": ".ds-btn-gold-sm{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.25rem;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.875rem;font-weight:600;background:var(--gold, #c8a96a);color:var(--navy, #0f1e33);border:0;border-radius:0;cursor:pointer;transition:background-color 250ms cubic-bezier(0.16, 1, 0.3, 1)} .ds-btn-gold-sm:hover{background:var(--gold-soft, #dcc59a)} .ds-btn-gold-sm:focus-visible{outline:2px solid var(--gold-text, #8a6a2e);outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link-gold",
+      "description": "Gold-ink underlined link on ivory.",
+      "html": "<div class=\"ds-ivory\"><a class=\"ds-link\" href=\"#\">View all treatments <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ".ds-ivory{padding:1.5rem;background:var(--ivory, #faf7f2)} .ds-link{display:inline-flex;align-items:center;gap:0.45rem;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.95rem;font-weight:600;color:var(--gold-text, #8a6a2e);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.35em;text-decoration-color:rgb(138 106 46 / 0.4);transition:text-decoration-color 250ms cubic-bezier(0.16, 1, 0.3, 1)} .ds-link:hover{text-decoration-color:currentColor} .ds-link:focus-visible{outline:2px solid var(--gold-text, #8a6a2e);outline-offset:3px}"
+    },
+    {
+      "name": "Underline Input",
+      "kind": "input",
+      "refersTo": "input-underline",
+      "description": "Booking form field on navy: bottom rule only.",
+      "html": "<div class=\"ds-navy\"><label class=\"ds-label\" for=\"ds-name\">Full name</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"Your name\"></div>",
+      "css": ".ds-navy{display:grid;gap:0.6rem;padding:1.75rem;background:var(--navy, #0f1e33)} .ds-label{font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.85rem;font-weight:600;color:var(--on-navy-label, #e9dfcc)} .ds-input{width:100%;padding:0.85rem 0;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:1rem;color:var(--ivory, #faf7f2);background:transparent;border:0;border-bottom:1px solid rgb(250 247 242 / 0.35);border-radius:0;transition:border-color 200ms} .ds-input::placeholder{color:rgb(250 247 242 / 0.6)} .ds-input:hover{border-bottom-color:rgb(250 247 242 / 0.6)} .ds-input:focus{outline:none;border-bottom-color:var(--gold, #c8a96a)} .ds-input:focus-visible{box-shadow:0 1px 0 0 var(--gold, #c8a96a)}"
+    },
+    {
+      "name": "Time Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Square selectable slot chips; selected fills gold.",
+      "html": "<div class=\"ds-chips\"><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-t\"><span>9:00</span></label><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-t\" checked><span>11:30</span></label><label class=\"ds-chip\"><input type=\"radio\" name=\"ds-t\" disabled><span>14:00</span></label></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:0.5rem;padding:1.75rem;background:var(--navy, #0f1e33)} .ds-chip{position:relative} .ds-chip input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer} .ds-chip span{display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0.5rem 1rem;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.9rem;font-variant-numeric:tabular-nums;color:var(--ivory, #faf7f2);border:1px solid rgb(250 247 242 / 0.28);transition:background-color 200ms,border-color 200ms,color 200ms} .ds-chip input:hover + span{border-color:var(--gold, #c8a96a)} .ds-chip input:checked + span{background:var(--gold, #c8a96a);border-color:var(--gold, #c8a96a);color:var(--navy, #0f1e33)} .ds-chip input:focus-visible + span{outline:2px solid var(--gold, #c8a96a);outline-offset:3px} .ds-chip input:disabled + span{color:rgb(250 247 242 / 0.35);border-color:rgb(250 247 242 / 0.12);text-decoration:line-through}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Solid-state header: logo, links, emergency phone, small gold button.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-logo\" href=\"#\"><span class=\"ds-logo-mark\"></span>Cove<span class=\"ds-logo-sub\">Dental</span></a><nav class=\"ds-nav\"><a href=\"#\">Treatments</a><a href=\"#\">Our dentist</a><a href=\"#\">Fees &amp; funds</a></nav><a class=\"ds-phone\" href=\"#\"><span>Dental emergency?</span>02 9000 0000</a></header>",
+      "css": ".ds-header{display:flex;align-items:center;gap:2rem;height:84px;padding:0 1.5rem;background:var(--navy, #0f1e33);color:var(--ivory, #faf7f2);box-shadow:0 1px 0 rgb(200 169 106 / 0.28)} .ds-logo{display:inline-flex;align-items:baseline;gap:0.4rem;font-family:'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;font-weight:500;font-size:1.85rem;line-height:1;color:inherit;text-decoration:none} .ds-logo-mark{width:0.7rem;height:0.7rem;align-self:center;border:1px solid var(--gold, #c8a96a);border-radius:50% 50% 50% 0;transform:rotate(-45deg)} .ds-logo-sub{font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.7rem;font-weight:600;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold, #c8a96a)} .ds-nav{display:flex;gap:2rem;margin-left:auto;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.9rem} .ds-nav a{color:rgb(250 247 242 / 0.74);text-decoration:none;transition:color 200ms} .ds-nav a:hover{color:var(--ivory, #faf7f2)} .ds-nav a:focus-visible,.ds-phone:focus-visible{outline:2px solid var(--gold, #c8a96a);outline-offset:3px} .ds-phone{display:grid;text-align:right;font-family:Manrope, 'Helvetica Neue', Arial, sans-serif;font-size:0.92rem;font-weight:600;line-height:1.25;color:inherit;text-decoration:none} .ds-phone span{font-size:0.75rem;font-weight:400;color:var(--on-navy-label, #e9dfcc)}"
+    },
+    {
+      "name": "Open Slots Panel",
+      "kind": "card",
+      "refersTo": "slots-panel",
+      "description": "Hero panel of next open consultations; rows carry into the booking form.",
+      "html": "<aside class=\"ds-slots\"><h3>Next open consultations</h3><p>45 minutes, including a 3D smile scan.</p><button class=\"ds-slot\"><span>Tue 14 Jan</span><b>10:30</b><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><button class=\"ds-slot\"><span>Wed 15 Jan</span><b>15:00</b><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button></aside>",
+      "css": ".ds-slots{max-width:26rem;padding:1.75rem;background:rgb(15 30 51 / 0.92);border:1px solid rgb(200 169 106 / 0.28);color:var(--ivory, #faf7f2);font-family:Manrope, 'Helvetica Neue', Arial, sans-serif} .ds-slots h3{margin:0;font-family:'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;font-weight:500;font-size:1.6rem;line-height:1.1} .ds-slots p{margin:0.35rem 0 1.25rem;font-size:0.85rem;color:rgb(250 247 242 / 0.74)} .ds-slot{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:1rem;width:100%;padding:0.95rem 0;background:none;color:inherit;font:inherit;border:0;border-top:1px solid rgb(200 169 106 / 0.28);text-align:left;cursor:pointer;transition:color 200ms} .ds-slot b{font-weight:600;font-variant-numeric:tabular-nums} .ds-slot svg{color:var(--gold, #c8a96a)} .ds-slot:hover{color:var(--gold, #c8a96a)} .ds-slot:focus-visible{outline:2px solid var(--gold, #c8a96a);outline-offset:3px}"
+    },
+    {
+      "name": "Comparison Grip",
+      "kind": "custom",
+      "refersTo": "compare-grip",
+      "description": "Smile-study slider handle: 1px gold line with a navy circle grip.",
+      "html": "<div class=\"ds-compare\"><div class=\"ds-handle\" tabindex=\"0\" role=\"slider\" aria-valuenow=\"50\" aria-label=\"Compare\"><span class=\"ds-grip\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 6v12M15 6v12\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg></span></div></div>",
+      "css": ".ds-compare{position:relative;height:12rem;background:var(--navy-deep, #0a1626)} .ds-handle{position:absolute;top:0;bottom:0;left:50%;width:1px;background:var(--gold, #c8a96a)} .ds-handle:focus-visible{outline:none} .ds-grip{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:3.25rem;height:3.25rem;transform:translate(-50%,-50%);border:1px solid var(--gold, #c8a96a);border-radius:50%;background:var(--navy, #0f1e33);color:var(--gold, #c8a96a);box-shadow:0 10px 30px -8px rgb(0 0 0 / 0.5);transition:transform 300ms cubic-bezier(0.16, 1, 0.3, 1)} .ds-handle:hover .ds-grip,.ds-handle:active .ds-grip{transform:translate(-50%,-50%) scale(1.08)} .ds-handle:focus-visible .ds-grip{outline:2px solid var(--gold, #c8a96a);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Studio on the Water",
+    "overview": "Cove Dental reads as a private studio by the sea at dusk, not a clinic. Night-sea navy owns whole regions of the page (the hero, the smile study, booking, the menu sheet), ivory owns the reading sections, a sand tint of ivory marks the experience band, and charcoal closes the page in the footer. Colour arrives in large territories, never as scattered cards; a section is one material from edge to edge.\n\nChampagne gold is jewellery, not paint. It draws the 1px rules, the icons, the selected chip, the comparison grip and the one primary button. Cormorant Garamond carries the voice at display scale; Manrope stays small, calm and legible underneath it. Corners are square, photography runs full-bleed, and depth comes from the sea photography and the navy washes over it rather than from stacked surfaces.\n\nDensity is low and deliberate: long section padding, lists divided by hairlines instead of boxed into cards, and one action per region. Motion is slow and settling, a single long ease-out curve that lets things arrive and rest. The visual anti-reference is the category default: the teal split hero with a dental chair, a stock smile and a row of icon cards. No clinical imagery anywhere.",
+    "keyCharacteristics": [
+      "Whole-region colour: navy, ivory, sand and charcoal bands, never colour-filled cards on ivory.",
+      "Champagne gold only for hairlines, icons, selected states and the primary button.",
+      "Cormorant Garamond 500 at display scale over small, calm Manrope.",
+      "Square corners; circles only for the grip, the success mark and the logo mark.",
+      "Hairline-divided lists (treatments, fees, credentials, journey, hours) instead of card grids.",
+      "Full-bleed sea photography with directional navy washes.",
+      "One slow ease-out curve for every transition."
+    ],
+    "rules": [
+      {
+        "name": "The Region Rule",
+        "body": "A colour owns a whole band, edge to edge. Navy, ivory, sand and charcoal are section materials; nothing on ivory gets a navy or gold filled card to make it stand out.",
+        "section": "colors"
+      },
+      {
+        "name": "The Jewellery Rule",
+        "body": "Champagne gold appears as lines, icons, the selected state and the one primary button per region. It is never a background band, never body copy, and never text on ivory; on light grounds use `gold-text` (or `gold-text-sand` inside the sand band).",
+        "section": "colors"
+      },
+      {
+        "name": "The Label Shell Rule",
+        "body": "Small labels on navy use Shell (`on-navy-label`), not champagne. Champagne at 0.85rem on navy reads as decoration, not information.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Speaks Rule",
+        "body": "Cormorant Garamond is only used at 1.35rem and up, at weight 500. Manrope never goes above 1.2rem. If a line needs to be loud, it is serif; if it needs to be read quickly, it is sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Labels are sentence case and untracked. Uppercase tracked text is limited to the logo's \"Dental\" wordmark, the Before/After image tags and day abbreviations inside date chips; headings are never preceded by a small uppercase label.",
+        "section": "typography"
+      },
+      {
+        "name": "The Over-Image Rule",
+        "body": "A soft, diffuse shadow is allowed only on an element that floats over photography or follows the pointer. Everything resting on a section band is flat and separated by hairlines.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Every division is a 1px line. Lists of treatments, fees, credentials, journey steps, hours and case details are separated by rules above and below, never boxed into cards.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** give each section one material (navy, ivory, sand or charcoal) edge to edge, and change material between neighbouring bands.",
+      "**Do** use `gold-text` for any gold you expect to be read on ivory, and `gold-text-sand` inside the sand band.",
+      "**Do** separate list items with 1px rules above and below (`rule` on light, `navy-line` on navy).",
+      "**Do** keep corners square; use a full circle only for a grip, a status ring or the logo mark.",
+      "**Do** use the single `ease-out` curve (cubic-bezier(0.16, 1, 0.3, 1)) for every transition, and collapse motion under `prefers-reduced-motion`.",
+      "**Do** keep the emergency phone reachable in one tap at every width (header from 720px, bottom bar below).",
+      "**Do** use tabular figures for times, prices, hours and step numbers."
+    ],
+    "donts": [
+      "**Don't** use the category default: a teal split hero, a dental chair, a stock smile or a row of icon cards.",
+      "**Don't** use clinical imagery (chairs, drills, instruments, gloved hands); the sea and the studio carry the photography.",
+      "**Don't** fill a background band or a card with champagne gold, or set body copy in it.",
+      "**Don't** put a small uppercase label above a heading; headings stand on their own.",
+      "**Don't** add drop shadows to anything resting on a section band; shadows belong only to elements floating over photography or following the pointer.",
+      "**Don't** set Manrope above 1.2rem or Cormorant below 1.35rem.",
+      "**Don't** round rectangular corners."
+    ]
+  }
+}
