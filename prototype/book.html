@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Book a visit · Cove Dental, Bondi Beach</title>
+  <meta name="description" content="Book a consultation or a check-up at Cove Dental, Bondi Beach. Choose a time online and we'll confirm by text.">
+  <meta name="theme-color" content="#0F1E33">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Prototype only: in Next.js these load through next/font and are self-hosted. -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="book.css">
+</head>
+<body class="book">
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.7 4.3-2.1 1.4a11 11 0 0 0 6.2 6.2l1.4-2.1L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.2 9.3c.3 2.2 2.3 4.3 4.6 4.8l1-.9 1.4.7c-.2.9-.9 1.5-1.9 1.4-3-.3-5.8-3.1-6.1-6.1-.1-1 .5-1.7 1.4-1.9l.7 1.4Z" fill="currentColor"/></symbol>
+    <symbol id="i-grip" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="16.9" cy="7.1" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 20v-7h2.4l.4-2.8h-2.8V8.5c0-.8.3-1.4 1.4-1.4h1.5V4.6c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.1H8.4V13h2.4v7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4.5 2.3 4.7 5.2.8-3.8 3.6.9 5.1L12 16.3l-4.6 2.4.9-5.1-3.8-3.6 5.2-.8Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <span class="site-header__progress" data-progress aria-hidden="true"></span>
+    <div class="site-header__inner">
+      <a class="logo" href="index.html" aria-label="Cove Dental, home">
+        <span class="logo__mark" aria-hidden="true"></span>Cove<span class="logo__sub">Dental</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#treatments">Treatments</a>
+        <a href="index.html#dentist">Our dentist</a>
+        <a href="index.html#experience">The experience</a>
+        <a href="index.html#fees">Fees &amp; funds</a>
+        <a href="index.html#visit">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="header-phone" href="tel:+61290000000">
+          <span class="header-phone__label">Dental emergency?</span>
+          <span class="header-phone__number"><svg class="icon"><use href="#i-phone"/></svg>02 9000 0000</span>
+        </a>
+        <a class="btn btn--gold btn--sm" href="book.html">Book a consultation</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-sheet" data-menu-toggle>
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+          <span class="menu-toggle__label">Menu</span>
+        </button>
+      </div>
+    </div>
+    <div class="menu-sheet" id="menu-sheet" data-menu-sheet hidden>
+      <nav class="menu-sheet__nav" aria-label="Main">
+        <a href="index.html#treatments">Treatments</a>
+        <a href="index.html#dentist">Our dentist</a>
+        <a href="index.html#experience">The experience</a>
+        <a href="index.html#fees">Fees &amp; funds</a>
+        <a href="index.html#visit">Contact</a>
+      </nav>
+      <div class="menu-sheet__foot">
+        <a class="btn btn--gold btn--block" href="book.html">Book a consultation</a>
+        <a class="menu-sheet__phone" href="tel:+61290000000"><svg class="icon"><use href="#i-phone"/></svg>Dental emergency? 02 9000 0000</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="book-page">
+    <div class="wrap book-head">
+      <a class="back-link" href="index.html"><svg class="icon"><use href="#i-chevron"/></svg>Back to home</a>
+      <h1 class="display book-head__title" data-split>Book a visit</h1>
+      <p class="book-head__lede" data-reveal>A $250 consultation with Dr Amara Okafor, or a check-up for you or your child. Choose a time and we'll text to confirm within the hour, during opening hours.</p>
+    </div>
+
+    <div class="wrap book-layout" data-book-layout>
+      <form class="steps" id="booking" data-booking novalidate>
+
+        <!-- Step 1: treatment -->
+        <section class="step" data-step="1" aria-labelledby="step1-title">
+          <div class="step__head">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h2 class="step__title" id="step1-title">What brings you in?</h2>
+            <p class="step__value" data-step-value></p>
+            <button class="step__edit" type="button" data-edit="1">Change<span class="visually-hidden"> treatment</span></button>
+          </div>
+          <div class="step__body">
+            <div class="step__inner">
+              <fieldset class="options" data-options="consult">
+                <legend class="options__legend">A consultation about treatment</legend>
+              </fieldset>
+              <fieldset class="options" data-options="care">
+                <legend class="options__legend">Everyday care</legend>
+              </fieldset>
+              <p class="field__error" id="interest-error" data-error="interest" hidden>Choose one option, or "Not sure yet".</p>
+              <button class="btn btn--navy" type="button" data-next="1">Continue <svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 2: day and time -->
+        <section class="step" data-step="2" aria-labelledby="step2-title">
+          <div class="step__head">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h2 class="step__title" id="step2-title">Choose a time</h2>
+            <p class="step__value" data-step-value></p>
+            <button class="step__edit" type="button" data-edit="2">Change<span class="visually-hidden"> time</span></button>
+          </div>
+          <div class="step__body">
+            <div class="step__inner">
+              <div class="calendar">
+                <div class="calendar__bar">
+                  <p class="calendar__month" data-month aria-live="polite"></p>
+                  <div class="calendar__nav">
+                    <button class="icon-btn" type="button" data-week="-1" aria-label="Earlier dates"><svg class="icon"><use href="#i-chevron"/></svg></button>
+                    <button class="icon-btn icon-btn--flip" type="button" data-week="1" aria-label="Later dates"><svg class="icon"><use href="#i-chevron"/></svg></button>
+                  </div>
+                </div>
+                <fieldset class="days" data-days>
+                  <legend class="visually-hidden">Day</legend>
+                </fieldset>
+                <div class="times" data-times aria-live="polite"></div>
+              </div>
+              <p class="field__error" id="slot-error" data-error="slot" hidden>Choose a day and a time.</p>
+              <button class="btn btn--navy" type="button" data-next="2">Continue <svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 3: details -->
+        <section class="step" data-step="3" aria-labelledby="step3-title">
+          <div class="step__head">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h2 class="step__title" id="step3-title">Your details</h2>
+            <p class="step__value" data-step-value></p>
+            <button class="step__edit" type="button" data-edit="3">Change<span class="visually-hidden"> details</span></button>
+          </div>
+          <div class="step__body">
+            <div class="step__inner">
+              <div class="fields">
+                <div class="float">
+                  <input class="float__input" id="name" name="name" autocomplete="name" placeholder=" " required>
+                  <label class="float__label" for="name">Full name</label>
+                  <p class="field__error" id="name-error" data-error="name" hidden>Enter your name.</p>
+                </div>
+                <div class="float">
+                  <input class="float__input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder=" " required aria-describedby="phone-hint">
+                  <label class="float__label" for="phone">Mobile</label>
+                  <p class="float__hint" id="phone-hint">We'll text to confirm.</p>
+                  <p class="field__error" id="phone-error" data-error="phone" hidden>Enter an Australian mobile, like 0412 345 678.</p>
+                </div>
+                <div class="float float--wide">
+                  <input class="float__input" id="email" name="email" type="email" autocomplete="email" placeholder=" " required>
+                  <label class="float__label" for="email">Email</label>
+                  <p class="field__error" id="email-error" data-error="email" hidden>Enter an email address, like name@example.com.</p>
+                </div>
+              </div>
+
+              <fieldset class="segmented">
+                <legend class="segmented__legend">Have you been to Cove before?</legend>
+                <label><input type="radio" name="visited" value="no" checked><span>First visit</span></label>
+                <label><input type="radio" name="visited" value="yes"><span>I've been before</span></label>
+              </fieldset>
+
+              <label class="toggle">
+                <input type="checkbox" name="nervous" role="switch">
+                <span class="toggle__track" aria-hidden="true"></span>
+                <span class="toggle__text"><strong>I feel nervous about the dentist</strong>We'll let Dr Okafor know, so we can go at your pace.</span>
+              </label>
+
+              <div class="float float--wide">
+                <textarea class="float__input float__input--area" id="note" name="note" rows="3" placeholder=" "></textarea>
+                <label class="float__label" for="note">Anything else we should know? (optional)</label>
+                <p class="float__hint">Please don't include medical details here. We'll ask for those privately at your visit.</p>
+              </div>
+
+              <label class="consent">
+                <input type="checkbox" name="consent" required>
+                <span>I agree to Cove Dental contacting me about this booking, as described in the <a href="privacy.html" target="_blank" rel="noopener">privacy policy<span class="visually-hidden"> (opens in a new tab)</span></a>.</span>
+              </label>
+              <p class="field__error" id="consent-error" data-error="consent" hidden>Tick the box so we can contact you.</p>
+            </div>
+          </div>
+        </section>
+      </form>
+
+      <aside class="summary" aria-labelledby="summary-title">
+        <div class="summary__card">
+          <div class="summary__who">
+            <img src="images/dentist-portrait.webp" alt="" width="1200" height="1800">
+            <p><strong id="summary-title" data-sum-title>Your consultation</strong><span>with Dr Amara Okafor</span></p>
+          </div>
+          <dl class="summary__list">
+            <div><dt>Treatment</dt><dd data-sum="interest">Not chosen</dd></div>
+            <div><dt>Day</dt><dd data-sum="day">Not chosen</dd></div>
+            <div><dt>Time</dt><dd data-sum="time">Not chosen</dd></div>
+            <div><dt>Length</dt><dd data-sum-length>45 minutes</dd></div>
+            <div><dt>Fee</dt><dd><span class="summary__fee" data-sum-fee>$250</span><span data-sum-fee-note>Comes off your first treatment if you go ahead within six months</span></dd></div>
+          </dl>
+          <button class="btn btn--gold btn--block" type="submit" form="booking" data-submit>
+            <span data-submit-label>Request this time</span>
+          </button>
+          <ul class="summary__notes">
+            <li><svg class="icon"><use href="#i-check"/></svg>Free to change or cancel up to 24 hours before</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>HICAPS on the day, so you only pay the gap</li>
+          </ul>
+        </div>
+        <div class="summary__place">
+          <svg class="icon"><use href="#i-pin"/></svg>
+          <p>Level 1, 12 Notts Avenue, Bondi Beach<br><a class="link" href="https://maps.google.com/?q=Notts+Avenue+Bondi+Beach+NSW" target="_blank" rel="noopener">Get directions <svg class="icon"><use href="#i-arrow"/></svg></a></p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Confirmation -->
+    <section class="wrap confirm" data-confirm hidden tabindex="-1" aria-labelledby="confirm-title">
+      <svg class="confirm__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="m20 33 8 8 16-17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2 class="display confirm__title" id="confirm-title" data-confirm-title>Request received</h2>
+      <p class="confirm__lede" data-confirm-text></p>
+      <dl class="confirm__details" data-confirm-details></dl>
+      <div class="confirm__actions">
+        <a class="btn btn--navy" href="#" download="cove-dental-consultation.ics" data-ics><svg class="icon"><use href="#i-calendar"/></svg>Add to calendar</a>
+        <a class="link" href="index.html">Back to home <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ol class="confirm__next">
+        <li><strong>Within the hour</strong>We text you to confirm the time.</li>
+        <li><strong>The day before</strong>A reminder, plus a short health form to fill in privately.</li>
+        <li><strong>On the day</strong>Arrive five minutes early. Parking is on Level B1; ask us for the code.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-footer>
+    <div class="site-footer__rule" aria-hidden="true"></div>
+    <div class="site-footer__sky" aria-hidden="true">
+      <div class="site-footer__wash"></div>
+      <div class="site-footer__beam"></div>
+      <div class="site-footer__glow"></div>
+      <div class="site-footer__grain"></div>
+    </div>
+    <div class="wrap site-footer__top">
+      <div class="site-footer__brand">
+        <p class="site-footer__label">&copy; <span data-year></span> Cove Dental</p>
+        <!-- TODO: real profile URLs once the practice's accounts exist -->
+        <ul class="site-footer__social" aria-label="Cove Dental elsewhere">
+          <li><a class="social-btn" href="#" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg><span class="social-btn__tip" aria-hidden="true">Instagram</span></a></li>
+          <li><a class="social-btn" href="#" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg><span class="social-btn__tip" aria-hidden="true">Facebook</span></a></li>
+          <li><a class="social-btn" href="https://wa.me/61400000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-chat"/></svg><span class="social-btn__tip" aria-hidden="true">WhatsApp</span></a></li>
+          <li><a class="social-btn" href="https://maps.google.com/?q=Notts+Avenue+Bondi+Beach+NSW" target="_blank" rel="noopener" aria-label="Google reviews"><svg class="icon"><use href="#i-star"/></svg><span class="social-btn__tip" aria-hidden="true">Google reviews</span></a></li>
+        </ul>
+        <p class="site-footer__note">A private dental studio by the water in Bondi&nbsp;Beach.</p>
+        <p class="site-footer__legal">Dr Amara Okafor, general dentist, AHPRA DEN0001234567</p>
+      </div>
+      <nav class="site-footer__col" aria-labelledby="footer-studio">
+        <p class="site-footer__label" id="footer-studio">Studio</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html#treatments"><span>Treatments</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="index.html#dentist"><span>Our dentist</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="index.html#experience"><span>The experience</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="index.html#fees"><span>Fees &amp; funds</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="index.html#faq"><span>Questions</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__col">
+        <p class="site-footer__label">Visit</p>
+        <ul class="site-footer__plain">
+          <li>Level 1, 12 Notts Avenue<br>Bondi Beach NSW 2026</li>
+          <li>Mon &ndash; Thu 8am &ndash; 7pm<br>Fri 8am &ndash; 5pm, Sat 9am &ndash; 2pm</li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__label">Contact</p>
+        <ul class="site-footer__links">
+          <li><a href="tel:+61290000000"><span>02 9000 0000</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="mailto:hello@example.com"><span>hello@example.com</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="book.html"><span>Book a consultation</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="privacy.html"><span>Privacy policy</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="privacy.html#accessibility"><span>Accessibility</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__word" aria-hidden="true" data-footer-word>
+      <div class="wrap site-footer__word-box">
+        <div class="site-footer__word-in" data-footer-word-in><span class="site-footer__lw"><span class="site-footer__l" data-footer-letter>C</span></span><span class="site-footer__lw"><span class="site-footer__l" data-footer-letter>o</span></span><span class="site-footer__lw"><span class="site-footer__l" data-footer-letter>v</span></span><span class="site-footer__lw"><span class="site-footer__l" data-footer-letter>e</span></span></div>
+      </div>
+      <div class="site-footer__foot"></div>
+    </div>
+  </footer>
+
+  <div class="book-bar" data-book-bar>
+    <p class="book-bar__text" data-bar-text>Choose a time</p>
+    <a class="book-bar__call" href="tel:+61290000000" aria-label="Call Cove Dental on 02 9000 0000"><svg class="icon"><use href="#i-phone"/></svg></a>
+    <button class="btn btn--gold btn--sm" type="submit" form="booking">Request</button>
+  </div>
+
+  <script src="mock-data.js"></script>
+  <script src="site.js"></script>
+  <script src="book.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "prototype/index.html"
+        ],
+        "createdAt": "2026-12-20T09:45:56.383Z",
+        "reason": "user pinned warm ivory #FAF7F2 in the brief"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "prototype/index.html"
+        ],
+        "createdAt": "2026-12-20T09:45:56.404Z",
+        "reason": "full-bleed section bands; content is inset by .wrap / .hero__content"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "prototype/index.html"
+        ],
+        "createdAt": "2026-12-20T14:01:38.487Z",
+        "reason": "user asked for the 21st.dev beam-wordmark-footer animation: the aria-hidden wordmark letters paint the moving light via background-clip:text"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "prototype/book.html"
+        ],
+        "createdAt": "2026-12-20T14:01:38.506Z",
+        "reason": "user asked for the 21st.dev beam-wordmark-footer animation: the aria-hidden wordmark letters paint the moving light via background-clip:text"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "prototype/privacy.html"
+        ],
+        "createdAt": "2026-12-20T14:10:19.585Z",
+        "reason": "user asked for the 21st.dev beam-wordmark-footer animation: the aria-hidden wordmark letters paint the moving light via background-clip:text"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "prototype/privacy.html"
+        ],
+        "createdAt": "2026-12-20T14:10:19.605Z",
+        "reason": "user pinned warm ivory #FAF7F2 in the brief"
+      }
+    ]
+  }
+}
