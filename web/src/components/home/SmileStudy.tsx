@@ -6,7 +6,6 @@ import { PHOTOS } from '@/content/images'
 import { BeforeAfter } from './BeforeAfter'
 
 export function SmileStudy() {
-  // A stock photo must never be shown to the public as a result.
   if (SMILE_STUDY.status === 'none' || (SMILE_STUDY.status === 'demo' && isProduction)) return null
   const demo = SMILE_STUDY.status === 'demo'
 
@@ -39,12 +38,7 @@ export function SmileStudy() {
             {copy.risk}
           </p>
         </div>
-        <BeforeAfter
-          before={SMILE_STUDY.before}
-          after={SMILE_STUDY.after}
-          alt={PHOTOS.smileStudy.alt}
-          graded={demo}
-        />
+        <BeforeAfter before={SMILE_STUDY.before} after={SMILE_STUDY.after} alt={PHOTOS.smileStudy.alt} />
       </div>
     </Section>
   )

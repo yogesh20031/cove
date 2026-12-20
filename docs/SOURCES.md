@@ -1,13 +1,13 @@
 # Placeholder photography (prototype only)
 
-All images are free Pexels stock, downloaded for the mock. Replace every one with real Cove Dental photography before launch.
-The smile-study "before" is the same photo with a CSS filter. It must be replaced with real, unedited, consented patient photos (AHPRA).
+The images listed below are free Pexels stock, downloaded for the mock. Replace every one with real Cove Dental photography before launch.
+The smile-study.webp and smile-study-before.webp assets are matched frames from one AI-generated illustrative comparison. The comparison must be replaced with real, unedited, consented patient photos (AHPRA).
+
+The dentist portrait is an ImageGen illustration of the fictional Dr Amara Okafor.
 
 | File | Pexels photo |
 |---|---|
 | hero-ocean-pool.webp | https://www.pexels.com/photo/person-swimming-on-pool-beside-ocean-1767990/ |
-| dentist-portrait.webp | https://www.pexels.com/photo/smiling-woman-with-white-teeth-20130737/ |
-| smile-study.webp | https://www.pexels.com/photo/close-up-photo-of-person-s-smile-7298633/ |
 | treatment-veneers.webp | https://www.pexels.com/photo/woman-with-red-lipstick-smiling-3762453/ |
 | treatment-invisalign.webp | https://www.pexels.com/photo/close-up-photo-of-woman-with-pink-lipstick-smiling-3762402/ |
 | treatment-implants.webp | https://www.pexels.com/photo/people-gathering-near-swimming-pool-785065/ |

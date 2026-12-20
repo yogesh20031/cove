@@ -12,10 +12,6 @@
   object-fit: cover;
   pointer-events: none;
 }
-/* Demo only: "before" is the same photo graded warm and dull. A verified study uses its own photo. */
-.graded {
-  filter: sepia(0.45) saturate(0.75) brightness(0.9) contrast(0.92) hue-rotate(-6deg);
-}
 .before {
   position: absolute;
   inset: 0;
@@ -56,7 +52,6 @@
 .compare[data-dragging] .grip {
   transform: translate(-50%, -50%) scale(1.08);
 }
-/* After a key press the divider glides; while dragging or sweeping it follows exactly. */
 .compare:not([data-dragging], [data-sweeping]) .handle,
 .compare:not([data-dragging], [data-sweeping]) .before {
   transition:

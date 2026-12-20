@@ -10,24 +10,20 @@ type BeforeAfterProps = {
   before: StaticImageData
   after: StaticImageData
   alt: string
-  /** Grade the "before" to fake a difference in the demo. */
-  graded?: boolean
 }
 
-// One demonstration pass, so visitors see it can be dragged.
 const SWEEP = [50, 18, 82, 50]
 const SWEEP_MS = 2600
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 const label =
   'absolute top-5 bg-navy-deep/72 px-3 py-1.5 text-micro font-semibold tracking-[0.16em] text-on-navy uppercase pointer-events-none'
 
-export function BeforeAfter({ before, after, alt, graded = false }: BeforeAfterProps) {
+export function BeforeAfter({ before, after, alt }: BeforeAfterProps) {
   const root = useRef<HTMLDivElement>(null)
   const handle = useRef<HTMLDivElement>(null)
   const position = useRef(50)
   const stopSweep = useRef(() => {})
 
-  // Written to the DOM directly: a re-render per frame of a drag would be wasted work.
   function setPosition(percent: number) {
     const value = Math.min(100, Math.max(0, percent))
     position.current = value
@@ -123,7 +119,7 @@ export function BeforeAfter({ before, after, alt, graded = false }: BeforeAfterP
     >
       <Image
         src={after}
-        alt={`After treatment: ${alt}`}
+        alt={`After: ${alt}`}
         fill
         sizes="(min-width: 60rem) 60vw, 100vw"
         className={styles.image}
@@ -132,10 +128,10 @@ export function BeforeAfter({ before, after, alt, graded = false }: BeforeAfterP
       <div className={styles.before}>
         <Image
           src={before}
-          alt="Before treatment"
+          alt="Before comparison"
           fill
           sizes="(min-width: 60rem) 60vw, 100vw"
-          className={cn(styles.image, graded && styles.graded)}
+          className={styles.image}
           draggable={false}
         />
       </div>
