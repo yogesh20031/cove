@@ -15,6 +15,7 @@ for (const route of ROUTES) {
     // A blocked script or style is reported here even when nothing reaches the console.
     await page.addInitScript(() => {
       document.addEventListener('securitypolicyviolation', (event) => {
+        // eslint-disable-next-line no-console -- runs in the browser, to reach the console listener above
         console.error(`content policy: ${event.violatedDirective} blocked ${event.blockedURI}`)
       })
     })

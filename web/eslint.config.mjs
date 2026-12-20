@@ -6,6 +6,8 @@ export default defineConfig([
   ...nextVitals,
   ...nextTs,
   {
+    // Next's config only loads the import plugin for these, so .cjs would crash the run.
+    files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
     rules: {
       '@typescript-eslint/no-explicit-any': 'error',
       // 'never' still allows `as const`; anything else has to be narrowed properly.
