@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import { PhotoTag } from '@/components/ui/PhotoTag'
 import reveal from '@/components/ui/reveal.module.css'
 import { DENTIST } from '@/content/dentist'
@@ -16,6 +17,7 @@ export function DentistPortrait() {
         alt={PHOTOS.dentist.alt}
         sizes="(min-width: 60rem) 30rem, 100vw"
         placeholder="blur"
+        {...loadEarly}
         className="aspect-[4/5] h-auto w-full object-cover object-[50%_20%]"
       />
       <PhotoTag meta={DENTIST.since}>{DENTIST.position}</PhotoTag>

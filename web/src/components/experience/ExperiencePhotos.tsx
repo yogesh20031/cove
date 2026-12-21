@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import reveal from '@/components/ui/reveal.module.css'
 import { PHOTOS } from '@/content/images'
 import { cn } from '@/lib/cn'
@@ -15,6 +16,8 @@ export function ExperiencePhotos() {
           src={PHOTOS.experienceDawn.src}
           alt={PHOTOS.experienceDawn.alt}
           sizes="(min-width: 60rem) 28vw, 66vw"
+          placeholder="blur"
+          {...loadEarly}
           data-parallax="-0.08"
           className={image}
         />
@@ -31,6 +34,8 @@ export function ExperiencePhotos() {
           src={PHOTOS.experiencePool.src}
           alt={PHOTOS.experiencePool.alt}
           sizes="(min-width: 60rem) 24vw, 58vw"
+          placeholder="blur"
+          {...loadEarly}
           data-parallax="0.1"
           className={image}
         />

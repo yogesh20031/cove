@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import { TextLink } from '@/components/ui/TextLink'
 import { feeFrom, type Treatment } from '@/content/treatments'
 
@@ -9,6 +10,8 @@ export function TreatmentIndexRow({ treatment }: { treatment: Treatment }) {
         src={treatment.photo.src}
         alt={treatment.photo.alt}
         sizes="(min-width: 40rem) 12rem, 100vw"
+        placeholder="blur"
+        {...loadEarly}
         className="aspect-[16/10] h-auto w-full object-cover sm:aspect-[4/5]"
       />
       <div>

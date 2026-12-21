@@ -1,6 +1,7 @@
 'use client'
 
 import Image, { type StaticImageData } from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import { useEffect, useRef, type KeyboardEvent, type PointerEvent } from 'react'
 import { GripIcon } from '@/components/icons/GripIcon'
 import { cn } from '@/lib/cn'
@@ -122,6 +123,8 @@ export function BeforeAfter({ before, after, alt }: BeforeAfterProps) {
         alt={`After: ${alt}`}
         fill
         sizes="(min-width: 60rem) 60vw, 100vw"
+        placeholder="blur"
+        {...loadEarly}
         className={styles.image}
         draggable={false}
       />
@@ -131,6 +134,8 @@ export function BeforeAfter({ before, after, alt }: BeforeAfterProps) {
           alt="Before comparison"
           fill
           sizes="(min-width: 60rem) 60vw, 100vw"
+          placeholder="blur"
+          {...loadEarly}
           className={styles.image}
           draggable={false}
         />

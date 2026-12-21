@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import { BookingCta } from '@/components/cta/BookingCta'
 import { PinIcon } from '@/components/icons/PinIcon'
 import { PhotoTag } from '@/components/ui/PhotoTag'
@@ -21,6 +22,7 @@ export function VisitSection() {
               alt={PHOTOS.bondi.alt}
               sizes="(min-width: 70rem) 50vw, 100vw"
               placeholder="blur"
+              {...loadEarly}
               className="aspect-[4/3] h-auto w-full object-cover object-[50%_60%]"
             />
             <PhotoTag icon={<PinIcon />}>Two minutes’ walk from Bondi Icebergs</PhotoTag>

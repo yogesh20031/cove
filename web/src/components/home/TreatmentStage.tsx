@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { loadEarly } from '@/lib/image-loading'
 import { PhotoTag } from '@/components/ui/PhotoTag'
 import type { Treatment } from '@/content/treatments'
 import { cn } from '@/lib/cn'
@@ -25,7 +26,10 @@ export function TreatmentStage({
             src={treatment.photo.src}
             alt=""
             fill
-            sizes="27rem"
+            // Hidden below lg, so phones fetch a 1px-wide copy instead of the full photo.
+            sizes="(min-width: 60rem) 27rem, 1px"
+            placeholder="blur"
+            {...loadEarly}
             className={cn(treatment.focus === 'lower-right' && styles.lowerRight)}
           />
           <PhotoTag meta={`${count(index + 1)} / ${count(treatments.length)}`}>{treatment.name}</PhotoTag>

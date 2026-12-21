@@ -23,8 +23,14 @@ export function HeroVideo({ poster }: { poster: string }) {
     if (!video || !autoplay) return
     let pausedByScroll = false
     video.muted = true
-    video.preload = 'auto'
-    play(video)
+    // The 2 MB video waits for the page's images, so on a slow line the photos arrive first
+    // and the poster covers the wait.
+    const start = () => {
+      video.preload = 'auto'
+      play(video)
+    }
+    if (document.readyState === 'complete') start()
+    else window.addEventListener('load', start, { once: true })
     // No point decoding video nobody can see.
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry?.isIntersecting && !video.paused) {
@@ -37,6 +43,7 @@ export function HeroVideo({ poster }: { poster: string }) {
     })
     observer.observe(video)
     return () => {
+      window.removeEventListener('load', start)
       observer.disconnect()
       video.pause()
     }
