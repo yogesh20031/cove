@@ -30,7 +30,7 @@ export function Hero() {
         </h1>
         <p className="mt-6 mb-9 max-w-136 intro-lede text-lede text-on-forest-soft">
           Cosmetic and general dentistry by the water in Bondi. Veneers, implants, Invisalign and gentle
-          everyday care, planned around your face and your pace by Dr&nbsp;Amara&nbsp;Okafor.
+          everyday care, planned around your face and your pace by Dr&nbsp;Prerana&nbsp;Shrestha.
         </p>
         <div className="gap-x-8 gap-y-4 flex flex-wrap items-center intro-actions">
           <ButtonLink href="/book">Book an appointment</ButtonLink>

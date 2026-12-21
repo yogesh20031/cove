@@ -91,7 +91,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
         />
         <span className="gap-0.5 grid text-small text-ink-soft">
           <strong className="text-meta font-semibold text-ink">I feel nervous about the dentist</strong>
-          We’ll let Dr Okafor know, so we can go at your pace.
+          We’ll let Dr Shrestha know, so we can go at your pace.
         </span>
       </label>
 

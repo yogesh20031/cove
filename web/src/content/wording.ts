@@ -13,7 +13,7 @@ export const consultationCredit = () =>
   `The full ${consultationFee()} comes off your first treatment ${creditTerm}.`
 
 export const consultationNoteTail = () =>
-  `for ${CONSULTATION.minutes} minutes with Dr Okafor, including a 3D smile scan. It comes off your first treatment ${creditTerm}.`
+  `for ${CONSULTATION.minutes} minutes with Dr Shrestha, including a 3D smile scan. It comes off your first treatment ${creditTerm}.`
 
 export const consultationNote = () => `${consultationFee()} ${consultationNoteTail()}`
 
@@ -21,7 +21,7 @@ export const consultationFaqAnswer = () =>
   `Yes. The ${consultationFee()} consultation includes a 3D scan and a written plan, and the full amount comes off your first treatment ${creditTerm}.`
 
 export const visitLede = () =>
-  `Forty-five minutes with Dr Okafor, a 3D scan of your smile, and a written plan you can take away. ${consultationFee()}, and it comes off your first treatment ${creditTerm}.`
+  `Forty-five minutes with Dr Shrestha, a 3D scan of your smile, and a written plan you can take away. ${consultationFee()}, and it comes off your first treatment ${creditTerm}.`
 
 export const emergencyPromise = () => "Call before 10am and we'll do our best to see you the same day."
 

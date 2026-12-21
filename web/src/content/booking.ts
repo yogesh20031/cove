@@ -4,7 +4,7 @@ import { consultationFee } from './wording'
 
 export const BOOKING_COPY = {
   title: 'Book an appointment',
-  ledeLive: `A ${consultationFee()} consultation with Dr Amara Okafor, or a check-up for you or your child. Choose a time and we’ll text to confirm within the hour, during opening hours.`,
+  ledeLive: `A ${consultationFee()} consultation with Dr Prerana Shrestha, or a check-up for you or your child. Choose a time and we’ll text to confirm within the hour, during opening hours.`,
   ledeRequest:
     'Choose a day that suits you and we’ll text to confirm a time within the hour, during opening hours.',
   noScript: `Booking online needs JavaScript. Call ${PRACTICE.phone.display} or message us on WhatsApp and we’ll book you in.`,

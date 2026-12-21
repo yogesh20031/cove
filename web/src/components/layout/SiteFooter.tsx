@@ -39,7 +39,7 @@ export function SiteFooter() {
             {PRACTICE.tagline}
           </p>
           <p data-rise className="mt-2 text-caption text-on-forest-soft">
-            {DENTIST.name}, general dentist, AHPRA {PRACTICE.ahpra}
+            {DENTIST.name}, dental surgeon, NMC No. {PRACTICE.nmc}
           </p>
         </div>
         <nav aria-labelledby="footer-studio">

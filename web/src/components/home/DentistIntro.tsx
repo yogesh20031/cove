@@ -20,7 +20,7 @@ export function DentistIntro() {
           </blockquote>
           <p className="max-w-144 text-ink-soft">{DENTIST.bio}</p>
           <Credentials />
-          <TextLink href="/our-dentist">Meet Dr Okafor</TextLink>
+          <TextLink href="/our-dentist">Meet Dr Shrestha</TextLink>
         </div>
       </div>
     </Section>

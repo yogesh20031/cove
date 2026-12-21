@@ -19,7 +19,7 @@ export const SMILE_STUDY: SmileStudyData = {
   caseFacts: [
     { label: 'Treatment', value: '6 porcelain veneers, upper' },
     { label: 'Visits', value: '3 over 4 weeks' },
-    { label: 'Dentist', value: 'Dr Amara Okafor' },
+    { label: 'Dentist', value: 'Dr Prerana Shrestha' },
   ],
 }
 

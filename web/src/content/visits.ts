@@ -36,7 +36,12 @@ export const VISIT_BY_ID: Readonly<Record<VisitId, Visit>> = {
     line: 'Lift stains safely, in the chair or at home.',
     ...consult(),
   },
-  unsure: { id: 'unsure', name: 'Not sure yet', line: 'Talk it through with Dr Okafor first.', ...consult() },
+  unsure: {
+    id: 'unsure',
+    name: 'Not sure yet',
+    line: 'Talk it through with Dr Shrestha first.',
+    ...consult(),
+  },
   checkup: {
     id: 'checkup',
     group: 'care',

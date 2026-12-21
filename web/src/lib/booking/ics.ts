@@ -37,7 +37,7 @@ function fold(line: string) {
 
 export function buildIcs(event: CalendarEvent) {
   const kind = event.visitGroup === 'care' ? 'visit' : 'consultation'
-  const description = `${event.minutes}-minute ${kind} with Dr Amara Okafor. Request ${event.reference}, awaiting confirmation.`
+  const description = `${event.minutes}-minute ${kind} with Dr Prerana Shrestha. Request ${event.reference}, awaiting confirmation.`
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',

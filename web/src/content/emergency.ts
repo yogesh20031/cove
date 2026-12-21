@@ -1,4 +1,4 @@
-// Both lists need Dr Okafor's approval before launch.
+// Both lists need Dr Shrestha's approval before launch.
 export const EMERGENCY = {
   title: 'Dental emergency?',
   counts: [

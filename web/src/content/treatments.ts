@@ -27,11 +27,11 @@ export type Treatment = {
   alternatives: string
   faqs: readonly TreatmentFaq[]
   related: readonly TreatmentSlug[]
-  // Fees, times and all clinical copy wait for Dr Okafor's approval.
+  // Fees, times and all clinical copy wait for Dr Shrestha's approval.
   placeholder: boolean
 }
 
-const suits = (what: string) => `Dr Okafor will explain whether ${what} at the consultation.`
+const suits = (what: string) => `Dr Shrestha will explain whether ${what} at the consultation.`
 
 export const TREATMENTS: readonly Treatment[] = [
   {
@@ -70,7 +70,7 @@ export const TREATMENTS: readonly Treatment[] = [
       { name: 'Review', text: 'A check-in two weeks later, then reviews for as long as you are with us.' },
     ],
     risks:
-      'Dr Okafor will go through the risks of veneers, including what happens to the tooth underneath, before you decide.',
+      'Dr Shrestha will go through the risks of veneers, including what happens to the tooth underneath, before you decide.',
     alternatives:
       'Whitening, bonding or orthodontic treatment may suit you instead. We will talk through each that applies.',
     faqs: [
@@ -119,7 +119,7 @@ export const TREATMENTS: readonly Treatment[] = [
       },
     ],
     risks:
-      'Implant placement is surgery. Dr Okafor will go through its risks and your healing plan before you decide.',
+      'Implant placement is surgery. Dr Shrestha will go through its risks and your healing plan before you decide.',
     alternatives:
       'A bridge or a denture may also replace missing teeth. We will talk through each that applies.',
     faqs: [
@@ -168,7 +168,7 @@ export const TREATMENTS: readonly Treatment[] = [
       { name: 'Retainers', text: 'Retainers hold your teeth in their new position after treatment.' },
     ],
     risks:
-      'Dr Okafor will go through the risks of moving teeth, and the need for retainers, before you decide.',
+      'Dr Shrestha will go through the risks of moving teeth, and the need for retainers, before you decide.',
     alternatives:
       'Braces, or leaving your teeth as they are, are also options. We will talk through each that applies.',
     faqs: [
@@ -209,7 +209,7 @@ export const TREATMENTS: readonly Treatment[] = [
       { name: 'Aftercare', text: 'We explain what to avoid afterwards and how to look after the colour.' },
     ],
     risks:
-      'Teeth and gums can feel sensitive during whitening. Dr Okafor will go through the risks before you decide.',
+      'Teeth and gums can feel sensitive during whitening. Dr Shrestha will go through the risks before you decide.',
     alternatives: 'A professional clean alone may lift surface stains. We will talk through what suits you.',
     faqs: [
       {

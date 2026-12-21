@@ -35,7 +35,7 @@ export const FAQS: readonly Faq[] = [
     featured: true,
     question: 'I’m nervous about the dentist. What can you do?',
     answer:
-      'Tell us when you book and Dr Okafor will plan a slower first visit. We agree on a stop signal before we start, you can wear noise-cancelling headphones, and sedation options are available for longer treatment.',
+      'Tell us when you book and Dr Shrestha will plan a slower first visit. We agree on a stop signal before we start, you can wear noise-cancelling headphones, and sedation options are available for longer treatment.',
   },
   {
     id: 'payment-plans',
@@ -69,6 +69,6 @@ export const FAQS: readonly Faq[] = [
     id: 'which-treatment',
     group: 'treatments',
     question: 'How do I know which treatment suits me?',
-    answer: `Start with a consultation. Dr Okafor looks at your teeth and bite, takes a 3D scan and talks through the options before anything is decided. You can also call us on ${PRACTICE.phone.display}.`,
+    answer: `Start with a consultation. Dr Shrestha looks at your teeth and bite, takes a 3D scan and talks through the options before anything is decided. You can also call us on ${PRACTICE.phone.display}.`,
   },
 ]

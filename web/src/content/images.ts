@@ -22,7 +22,7 @@ export type Photo = { src: StaticImageData; alt: string }
 export const PHOTOS = {
   heroSmile: { src: heroSmile, alt: 'A woman smiling in warm, dappled sunlight' },
   heroPoster: { src: heroPoster, alt: '' },
-  dentist: { src: dentistPortrait, alt: 'Dr Amara Okafor, principal dentist at Bharosa Dental Care' },
+  dentist: { src: dentistPortrait, alt: 'Dr Prerana Shrestha, principal dentist at Bharosa Dental Care' },
   experienceDawn: { src: experienceDawn, alt: 'An ocean pool at first light' },
   experiencePool: { src: experiencePool, alt: 'Bondi Icebergs pool and the open sea on a clear morning' },
   bondi: { src: locationBondi, alt: 'Aerial view of Bondi Beach and the Icebergs ocean pool' },
@@ -35,5 +35,5 @@ export const PHOTOS = {
   veneers: { src: treatmentVeneers, alt: 'Close-up of a bright, natural smile' },
   implants: { src: treatmentImplants, alt: 'An older man smiling in warm sunlight' },
   invisalign: { src: treatmentInvisalign, alt: 'A woman smiling against a blue background' },
-  whitening: { src: treatmentWhitening, alt: 'A woman smiling, half hidden by a knitted blanket' },
+  whitening: { src: treatmentWhitening, alt: 'A woman smiling, in soft daylight, showing her bright teeth' },
 } satisfies Record<string, Photo>

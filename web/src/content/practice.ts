@@ -31,7 +31,7 @@ export const PRACTICE = {
   mapsUrl: 'https://maps.google.com/?q=Notts+Avenue+Bondi+Beach+NSW',
   hours: HOURS,
   closures: CLOSURES,
-  ahpra: 'DEN0001234567',
+  nmc: '00000', // Nepal Medical Council number, placeholder
   placeholder: true,
 } as const
 

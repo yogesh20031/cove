@@ -35,5 +35,5 @@ export const AMENITIES = [
 
 export const NERVOUS = {
   title: 'If you feel nervous',
-  text: 'Tell us when you book and Dr Okafor will plan a slower first visit. We agree on a stop signal before we start, you can wear noise-cancelling headphones, and sedation options are available for longer treatment.',
+  text: 'Tell us when you book and Dr Shrestha will plan a slower first visit. We agree on a stop signal before we start, you can wear noise-cancelling headphones, and sedation options are available for longer treatment.',
 } as const

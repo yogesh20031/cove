@@ -63,7 +63,7 @@ export const FEES_NOTE =
 export const CONSULT_CARD = {
   label: 'Where everyone starts',
   title: 'Consultation & 3D smile scan',
-  unit: 'minutes with Dr Okafor',
+  unit: 'minutes with Dr Shrestha',
   includes: [
     '3D scan and photos of your smile',
     'A full oral health check',

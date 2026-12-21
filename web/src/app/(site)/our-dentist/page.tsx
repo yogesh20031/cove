@@ -36,14 +36,14 @@ export default function OurDentistPage() {
               href={DENTIST.registerUrl}
               className="link-underline text-meta font-semibold text-link"
             >
-              Check the registration on the Ahpra public register
+              Check the registration on the Nepal Medical Council register
             </ExternalLink>
           </div>
         </div>
       </Section>
       <Section tone="sage" aria-labelledby="career-title">
         <div className="wrap">
-          <Split id="career-title" title="How Dr Okafor works">
+          <Split id="career-title" title="How Dr Shrestha works">
             {DENTIST.approach.map((paragraph) => (
               <p key={paragraph} className="mt-4 max-w-144 text-large text-ink-soft first:mt-0">
                 {paragraph}

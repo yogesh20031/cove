@@ -47,7 +47,7 @@ export default function EmergencyPage() {
           <Split id="hospital-title" title="Go to a hospital emergency department if">
             <HairlineList items={EMERGENCY.hospital} />
             <p className="mt-5 font-semibold">In a life-threatening emergency, call 000.</p>
-            <Placeholder className="mt-4">Both lists are waiting for Dr Okafor’s approval.</Placeholder>
+            <Placeholder className="mt-4">Both lists are waiting for Dr Shrestha’s approval.</Placeholder>
           </Split>
           <Split id="hours-title" title="Opening hours">
             <HoursTable />

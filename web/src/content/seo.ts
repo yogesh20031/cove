@@ -12,7 +12,7 @@ export const SEO = {
   home: {
     title: `Bharosa Dental Care · Private dental studio in ${where}`,
     description:
-      'Cosmetic and general dentistry by the water in Bondi with Dr Amara Okafor. Veneers, implants, Invisalign, whitening and gentle everyday care.',
+      'Cosmetic and general dentistry by the water in Bondi with Dr Prerana Shrestha. Veneers, implants, Invisalign, whitening and gentle everyday care.',
   },
   treatments: {
     title: 'Treatments',
@@ -27,8 +27,8 @@ export const SEO = {
     description: `In pain? Call Bharosa Dental Care, ${where}. ${emergencyPromise()}`,
   },
   dentist: {
-    title: 'Dr Amara Okafor, dentist',
-    description: `Meet Dr Amara Okafor, the dentist who founded Bharosa Dental Care in ${where}. Training, memberships and registration.`,
+    title: 'Dr Prerana Shrestha, dentist',
+    description: `Meet Dr Prerana Shrestha, the dentist who founded Bharosa Dental Care in ${where}. Training, memberships and registration.`,
   },
   experience: {
     title: 'Your first visit',
