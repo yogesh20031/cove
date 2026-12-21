@@ -10,7 +10,7 @@ const featured = FAQS.filter((faq) => faq.featured)
 
 export function FeaturedQuestions() {
   return (
-    <Section tone="sand" aria-labelledby="faq-title">
+    <Section tone="sage" aria-labelledby="faq-title">
       <div className="wrap gap-12 grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-24">
         <div className="lg:sticky lg:top-[calc(var(--spacing-header)+2rem)] lg:self-start">
           <SplitHeading as="h2" id="faq-title" className="text-headline">
@@ -18,11 +18,11 @@ export function FeaturedQuestions() {
           </SplitHeading>
           <p data-reveal className="mt-5 mb-6 max-w-136 text-lead text-ink-soft">
             Something else on your mind? Call{' '}
-            <a href={PRACTICE.phone.href} className="link-underline font-semibold text-gold-text">
+            <a href={PRACTICE.phone.href} className="link-underline font-semibold text-link">
               {PRACTICE.phone.display}
             </a>{' '}
             or{' '}
-            <ExternalLink href={PRACTICE.whatsapp} className="link-underline font-semibold text-gold-text">
+            <ExternalLink href={PRACTICE.whatsapp} className="link-underline font-semibold text-link">
               message us on WhatsApp
             </ExternalLink>
             .

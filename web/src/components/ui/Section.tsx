@@ -1,13 +1,13 @@
 import type { ComponentPropsWithoutRef } from 'react'
 import { cn } from '@/lib/cn'
 
-export type Tone = 'ivory' | 'sand' | 'navy' | 'navy-deep'
+export type Tone = 'ivory' | 'sage' | 'forest' | 'forest-deep'
 
 export const toneClass: Record<Tone, string> = {
   ivory: 'bg-ivory text-ink',
-  sand: 'bg-sand text-ink',
-  navy: 'bg-navy text-on-navy',
-  'navy-deep': 'bg-navy-deep text-on-navy',
+  sage: 'bg-sage text-ink',
+  forest: 'bg-forest text-on-forest',
+  'forest-deep': 'bg-forest-deep text-on-forest',
 }
 
 type SectionProps = ComponentPropsWithoutRef<'section'> & { tone: Tone }

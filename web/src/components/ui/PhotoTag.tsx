@@ -13,12 +13,12 @@ export function PhotoTag({ meta, icon, children, className }: PhotoTagProps) {
   return (
     <figcaption
       className={cn(
-        'gap-3.5 absolute bottom-5 left-5 flex items-baseline bg-navy px-3.75 py-2.5 text-label font-semibold text-on-navy',
+        'gap-3.5 absolute bottom-5 left-5 flex items-baseline bg-forest px-3.75 py-2.5 text-label font-semibold text-on-forest',
         className,
       )}
     >
       {icon && <span className="self-center text-gold [&_svg]:size-4">{icon}</span>}
-      {meta && <span className="font-normal tabular-nums text-on-navy-soft">{meta}</span>}
+      {meta && <span className="font-normal tabular-nums text-on-forest-soft">{meta}</span>}
       {children}
     </figcaption>
   )

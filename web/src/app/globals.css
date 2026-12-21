@@ -5,24 +5,25 @@
 @theme {
   /* Only the brand palette exists, so an off-brand utility fails loudly. */
   --color-*: initial;
-  --color-navy: #0f1e33;
-  --color-navy-deep: #0a1626;
-  --color-navy-hover: #1a2d47;
-  --color-navy-line: rgb(200 169 106 / 0.28);
+  --color-forest: #193f36; /* deep eucalyptus: ivory on it 10.9:1, gold 5.2:1 */
+  --color-forest-deep: #0b1d16;
+  --color-forest-hover: #24574a;
+  --color-forest-line: rgb(200 169 106 / 0.28);
   --color-gold: #c8a96a; /* lines, icons, primary button, selected states. Never text on ivory. */
   --color-gold-soft: #dcc59a;
   --color-gold-text: #8a6a2e; /* 4.7:1 on ivory; retinted per tone below */
   --color-ivory: #faf7f2;
-  --color-sand: #f2ece2;
+  --color-sage: #dfe8df; /* pale sage panels; forest text on it 9.3:1 */
   --color-paper: #ffffff;
-  --color-ink: #0f1e33;
-  --color-ink-soft: #3d4a5c;
-  --color-rule: rgb(15 30 51 / 0.14);
-  --color-on-navy: #faf7f2;
-  --color-on-navy-soft: rgb(250 247 242 / 0.74);
-  --color-on-navy-label: #e9dfcc;
+  --color-ink: #193f36;
+  --color-ink-soft: #3f4f47;
+  --color-rule: rgb(25 63 54 / 0.14);
+  --color-link: #2f6b4f; /* 5.9:1 on ivory, 5.0:1 on sage; keeps links apart from body text */
+  --color-on-forest: #faf7f2;
+  --color-on-forest-soft: rgb(250 247 242 / 0.74);
+  --color-on-forest-label: #e9dfcc;
   --color-error: #a3402a; /* validation on light grounds */
-  --color-error-blush: #f3b9a6; /* validation on navy */
+  --color-error-blush: #f3b9a6; /* validation on forest */
 
   --font-display: var(--font-cormorant), 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --font-sans: var(--font-manrope), 'Helvetica Neue', Arial, sans-serif;
@@ -127,7 +128,7 @@
     overflow-x: clip;
     scroll-behavior: smooth;
     scroll-padding-top: var(--spacing-header);
-    scrollbar-color: var(--color-gold) var(--color-navy);
+    scrollbar-color: var(--color-gold) var(--color-forest);
     -webkit-text-size-adjust: 100%;
   }
   body {
@@ -144,7 +145,7 @@
   }
   ::selection {
     background: var(--color-gold);
-    color: var(--color-navy);
+    color: var(--color-forest);
   }
   * {
     caret-color: var(--color-gold-text);
@@ -153,11 +154,11 @@
     width: 10px;
   }
   ::-webkit-scrollbar-track {
-    background: var(--color-navy);
+    background: var(--color-forest);
   }
   ::-webkit-scrollbar-thumb {
     background: var(--color-gold);
-    border: 3px solid var(--color-navy);
+    border: 3px solid var(--color-forest);
     border-radius: 10px;
   }
   button {
@@ -173,20 +174,22 @@
 
   /* Section materials retint the semantic tokens, so one utility class reads correctly on any ground. */
   [data-tone='ivory'],
-  [data-tone='sand'] {
-    --color-ink: #0f1e33;
-    --color-ink-soft: #3d4a5c;
-    --color-rule: rgb(15 30 51 / 0.14);
+  [data-tone='sage'] {
+    --color-ink: #193f36;
+    --color-ink-soft: #3f4f47;
+    --color-rule: rgb(25 63 54 / 0.14);
+    --color-link: #2f6b4f;
     --color-gold-text: #8a6a2e;
   }
-  [data-tone='sand'] {
-    --color-gold-text: #795b23; /* 5.4:1 on sand */
+  [data-tone='sage'] {
+    --color-gold-text: #795b23; /* 5.0:1 on sage; the ivory shade drops to 4.0:1 here */
   }
-  [data-tone='navy'],
-  [data-tone='navy-deep'] {
+  [data-tone='forest'],
+  [data-tone='forest-deep'] {
     --color-ink: #faf7f2;
     --color-ink-soft: rgb(250 247 242 / 0.74);
     --color-rule: rgb(200 169 106 / 0.28);
+    --color-link: #8db59b; /* 5.2:1 on forest */
     --color-gold-text: #c8a96a;
   }
 

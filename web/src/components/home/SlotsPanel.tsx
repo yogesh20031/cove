@@ -15,7 +15,7 @@ export async function SlotsPanel() {
       {slots.length === 0 ? (
         <a
           href={PRACTICE.phone.href}
-          className="gap-2 flex min-h-14 items-center border-t border-navy-line font-semibold"
+          className="gap-2 flex min-h-14 items-center border-t border-forest-line font-semibold"
         >
           <PhoneIcon className="text-gold" />
           Call to find a time: {PRACTICE.phone.display}
@@ -26,7 +26,7 @@ export async function SlotsPanel() {
             <li key={`${dayId}-${time}`}>
               <Link
                 href={`/book?day=${dayId}&time=${time}`}
-                className="gap-4 grid h-14 grid-cols-[1fr_auto_auto] items-center border-t border-navy-line transition-colors hover:text-gold"
+                className="gap-4 grid h-14 grid-cols-[1fr_auto_auto] items-center border-t border-forest-line transition-colors hover:text-gold"
               >
                 <span className="text-meta">
                   <span className="sr-only">Book </span>
@@ -41,7 +41,7 @@ export async function SlotsPanel() {
       )}
       <Link
         href="/book?step=time"
-        className="gap-1.5 flex items-center border-t border-navy-line pt-4 text-label font-semibold"
+        className="gap-1.5 flex items-center border-t border-forest-line pt-4 text-label font-semibold"
       >
         See all times
         <ArrowIcon className="text-gold" />

@@ -52,12 +52,12 @@ export function SiteHeader({ variant }: { variant: HeaderVariant }) {
 
   return (
     <header
-      data-tone="navy"
+      data-tone="forest"
       className={cn(
-        'fixed inset-x-0 top-0 z-50 text-on-navy transition-[background-color,box-shadow] duration-400 ease-out',
+        'fixed inset-x-0 top-0 z-50 text-on-forest transition-[background-color,box-shadow] duration-400 ease-out',
         solid
-          ? 'bg-navy shadow-[0_1px_0_var(--color-navy-line)]'
-          : 'bg-linear-to-b from-navy-deep/92 via-navy-deep/70 via-60% to-navy-deep/0',
+          ? 'bg-forest shadow-[0_1px_0_var(--color-forest-line)]'
+          : 'bg-linear-to-b from-forest-deep/92 via-forest-deep/70 via-60% to-forest-deep/0',
       )}
     >
       <HeaderProgress visible={solid} />
@@ -71,13 +71,13 @@ export function SiteHeader({ variant }: { variant: HeaderVariant }) {
               key={item.href}
               item={item}
               pathname={pathname}
-              className="border-b border-transparent py-1 text-on-navy-soft transition-colors hover:text-on-navy aria-[current=page]:border-gold aria-[current=page]:text-on-navy"
+              className="border-b border-transparent py-1 text-on-forest-soft transition-colors hover:text-on-forest aria-[current=page]:border-gold aria-[current=page]:text-on-forest"
             />
           ))}
         </nav>
         <div className="gap-6 ml-auto flex items-center xl:ml-0">
           <a href={PRACTICE.phone.href} className="hidden text-right leading-tight md:block">
-            <span className="block text-micro text-on-navy-label">Dental emergency?</span>
+            <span className="block text-micro text-on-forest-label">Dental emergency?</span>
             <span className="gap-1.5 inline-flex items-center text-small font-semibold">
               <PhoneIcon />
               {PRACTICE.phone.display}

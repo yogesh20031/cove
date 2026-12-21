@@ -88,7 +88,7 @@ export default async function TreatmentPage({ params }: PageProps<'/treatments/[
         </div>
       </Section>
 
-      <Section tone="sand" aria-labelledby="steps-title">
+      <Section tone="sage" aria-labelledby="steps-title">
         <div className="wrap">
           <Split id="steps-title" title="How it works">
             <TreatmentSteps steps={treatment.steps} />
@@ -107,7 +107,7 @@ export default async function TreatmentPage({ params }: PageProps<'/treatments/[
         </div>
       </Section>
 
-      <Section tone="sand" aria-labelledby="considerations-title">
+      <Section tone="sage" aria-labelledby="considerations-title">
         <div className="wrap">
           <Split id="considerations-title" title="Things to consider">
             <Considerations treatment={treatment} />

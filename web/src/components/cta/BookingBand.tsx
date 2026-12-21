@@ -6,7 +6,7 @@ type BookingBandProps = Omit<Parameters<typeof BookingCta>[0], 'id'>
 // Ends every inner page.
 export function BookingBand(props: BookingBandProps) {
   return (
-    <Section tone="navy" aria-labelledby="booking-band-title">
+    <Section tone="forest" aria-labelledby="booking-band-title">
       <div className="wrap">
         <BookingCta id="booking-band-title" {...props} />
       </div>

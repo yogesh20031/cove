@@ -8,9 +8,9 @@ export function OfferPanel() {
       <ButtonLink href="/book" block>
         Request a time
       </ButtonLink>
-      <p className="mt-4 text-label text-on-navy-soft">
+      <p className="mt-4 text-label text-on-forest-soft">
         Or call{' '}
-        <a href={PRACTICE.phone.href} className="link-underline font-semibold text-on-navy">
+        <a href={PRACTICE.phone.href} className="link-underline font-semibold text-on-forest">
           {PRACTICE.phone.display}
         </a>
       </p>

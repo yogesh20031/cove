@@ -29,7 +29,7 @@ export default function FeesPage() {
           <FundsList />
         </div>
       </Section>
-      <Section tone="sand" aria-labelledby="fee-faq-title">
+      <Section tone="sage" aria-labelledby="fee-faq-title">
         <div className="wrap">
           <Split id="fee-faq-title" title="Questions about fees">
             <FaqList faqs={feeQuestions} group="faq-fees" />

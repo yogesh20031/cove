@@ -6,7 +6,7 @@ import { StudioGallery } from './StudioGallery'
 
 export function StudioSection() {
   return (
-    <Section tone="navy" aria-labelledby="studio-title">
+    <Section tone="forest" aria-labelledby="studio-title">
       <div className="wrap">
         <SectionHead id="studio-title" title="Inside the studio" intro={STUDIO_INTRO} />
         <StudioGallery />

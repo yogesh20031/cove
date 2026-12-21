@@ -46,10 +46,10 @@ export function BookingSummary({
       className="gap-4 grid lg:sticky lg:top-[calc(var(--spacing-header)+1.5rem)]"
     >
       <div
-        data-tone="navy"
-        className="p-7 bg-navy text-on-navy shadow-[0_30px_60px_-30px_rgb(15_30_51/0.55)]"
+        data-tone="forest"
+        className="p-7 bg-forest text-on-forest shadow-[0_30px_60px_-30px_rgb(25_63_54/0.55)]"
       >
-        <div className="gap-4 pb-5 flex items-center border-b border-navy-line">
+        <div className="gap-4 pb-5 flex items-center border-b border-forest-line">
           <Image
             src={PHOTOS.dentist.src}
             alt=""
@@ -60,14 +60,14 @@ export function BookingSummary({
             <strong id="summary-title" className="serif text-[1.5rem] font-medium">
               {visit.group === 'care' ? 'Your check-up' : 'Your consultation'}
             </strong>
-            <span className="text-label text-on-navy-soft">with {DENTIST.name}</span>
+            <span className="text-label text-on-forest-soft">with {DENTIST.name}</span>
           </p>
         </div>
         <dl className="mt-2 mb-6 text-small">
           {rows.map(({ term, value }) => (
             <Row key={term} term={term}>
               {/* Keyed by the value, so a change animates. */}
-              <dd key={value} className={cn('text-right', value ? styles.changed : 'text-on-navy/55')}>
+              <dd key={value} className={cn('text-right', value ? styles.changed : 'text-on-forest/65')}>
                 {value || 'Not chosen'}
               </dd>
             </Row>
@@ -78,7 +78,7 @@ export function BookingSummary({
           <Row term="Fee">
             <dd className="text-right">
               {visit.feeLabel}
-              <span className="block text-caption text-on-navy-soft">{visit.feeNote}</span>
+              <span className="block text-caption text-on-forest-soft">{visit.feeNote}</span>
             </dd>
           </Row>
         </dl>
@@ -86,10 +86,10 @@ export function BookingSummary({
         <button type="submit" form="booking" disabled={pending} className={buttonClass({ block: true })}>
           {pending ? 'Sending…' : submitLabel}
         </button>
-        <ul className="mt-5 gap-2.5 grid text-label text-on-navy-soft">
+        <ul className="mt-5 gap-2.5 grid text-label text-on-forest-soft">
           {BOOKING_COPY.notes.map((note) => (
             <li key={note} className="gap-2.5 flex items-start">
-              <CheckIcon className="mt-1 text-gold" />
+              <CheckIcon className="mt-1 text-link" />
               {note}
             </li>
           ))}
@@ -112,8 +112,8 @@ export function BookingSummary({
 
 function Row({ term, children }: { term: string; children: React.ReactNode }) {
   return (
-    <div className="gap-4 py-3 grid grid-cols-[6rem_1fr] border-b border-navy-line">
-      <dt className="text-on-navy-soft">{term}</dt>
+    <div className="gap-4 py-3 grid grid-cols-[6rem_1fr] border-b border-forest-line">
+      <dt className="text-on-forest-soft">{term}</dt>
       {children}
     </div>
   )

@@ -6,7 +6,7 @@
   --acc: 200 169 106; /* champagne: hairlines, beam, glow */
   --lit: 240 226 196; /* the light where it catches the letters */
   --word-top: #5b5038;
-  --word-foot: #0a1626;
+  --word-foot: #0b1d16;
   --ang: 118deg;
   --b: 58%;
   --px: 70%;
@@ -42,7 +42,7 @@
 }
 .wash {
   background:
-    radial-gradient(120% 90% at 8% 0%, rgb(30 54 92 / 0.55), transparent 55%),
+    radial-gradient(120% 90% at 8% 0%, rgb(36 84 70 / 0.55), transparent 55%),
     radial-gradient(90% 70% at 92% 8%, rgb(var(--acc) / 0.07), transparent 60%);
 }
 .beam {
@@ -157,7 +157,7 @@
 }
 .social:hover,
 .social:focus-visible {
-  color: var(--color-on-navy);
+  color: var(--color-on-forest);
   translate: 0 -2px;
   background: linear-gradient(180deg, rgb(var(--acc) / 0.3), rgb(var(--acc) / 0.08));
   box-shadow:
@@ -176,7 +176,7 @@
   font-size: 0.75rem;
   line-height: 1;
   font-weight: 600;
-  color: var(--color-navy);
+  color: var(--color-forest);
   background: var(--color-gold);
   opacity: 0;
   pointer-events: none;
@@ -286,7 +286,7 @@
   z-index: 2;
   height: 34%;
   pointer-events: none;
-  background: linear-gradient(180deg, transparent, rgb(10 22 38 / 0.55) 55%, var(--color-navy-deep));
+  background: linear-gradient(180deg, transparent, rgb(11 29 22 / 0.55) 55%, var(--color-forest-deep));
 }
 
 /* First view: hairlines draw, columns rise in turn, then the letters rise out of the edge. Nothing is

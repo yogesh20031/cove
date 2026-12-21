@@ -36,11 +36,11 @@ export default function EverydayCarePage() {
                 </dl>
                 <div className="mt-7">
                   {book ? (
-                    <ButtonLink href={`/book?visit=${book.visit}`} variant="navy">
+                    <ButtonLink href={`/book?visit=${book.visit}`} variant="forest">
                       {book.label}
                     </ButtonLink>
                   ) : (
-                    <a href={PRACTICE.phone.href} className="link-underline font-semibold text-gold-text">
+                    <a href={PRACTICE.phone.href} className="link-underline font-semibold text-link">
                       Call {PRACTICE.phone.display} to book
                     </a>
                   )}
@@ -50,7 +50,7 @@ export default function EverydayCarePage() {
           ))}
         </div>
       </Section>
-      <Section tone="sand" id="fees" aria-labelledby="care-fees-title">
+      <Section tone="sage" id="fees" aria-labelledby="care-fees-title">
         <div className="wrap">
           <Split id="care-fees-title" title="Fees">
             <PriceGroup group={EVERYDAY_PRICES} />

@@ -19,7 +19,7 @@ export function MenuSheet({ id, ref, pathname, open, onNavigate }: MenuSheetProp
       ref={ref}
       id={id}
       hidden={!open}
-      className="gap-10 fixed inset-x-0 top-header bottom-0 z-49 flex flex-col justify-between overflow-y-auto border-t border-navy-line bg-navy px-gutter pt-8 pb-[calc(2rem+env(safe-area-inset-bottom))] xl:hidden"
+      className="gap-10 fixed inset-x-0 top-header bottom-0 z-49 flex flex-col justify-between overflow-y-auto border-t border-forest-line bg-forest px-gutter pt-8 pb-[calc(2rem+env(safe-area-inset-bottom))] xl:hidden"
     >
       <nav aria-label="Menu" className="grid">
         {MENU_NAV.map((item) => (
@@ -28,7 +28,7 @@ export function MenuSheet({ id, ref, pathname, open, onNavigate }: MenuSheetProp
             item={item}
             pathname={pathname}
             onClick={onNavigate}
-            className="serif border-b border-navy-line py-3.5 text-title aria-[current=page]:text-gold"
+            className="serif border-b border-forest-line py-3.5 text-title aria-[current=page]:text-gold"
           />
         ))}
       </nav>
@@ -38,7 +38,7 @@ export function MenuSheet({ id, ref, pathname, open, onNavigate }: MenuSheetProp
         </ButtonLink>
         <a
           href={PRACTICE.phone.href}
-          className="gap-2 inline-flex items-center font-semibold text-on-navy-label"
+          className="gap-2 inline-flex items-center font-semibold text-on-forest-label"
         >
           <PhoneIcon className="text-gold" />
           Dental emergency? {PRACTICE.phone.display}

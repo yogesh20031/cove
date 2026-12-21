@@ -10,7 +10,7 @@ export function Amenities() {
     >
       {AMENITIES.map((item) => (
         <li key={item} className="gap-2.5 flex items-center">
-          <CheckIcon className="text-gold-text" />
+          <CheckIcon className="text-link" />
           {item}
         </li>
       ))}

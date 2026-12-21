@@ -42,7 +42,7 @@ export function VisitStep({ visitId, error, onChoose, onContinue }: VisitStepPro
       <button
         type="button"
         onClick={onContinue}
-        className={buttonClass({ variant: 'navy', className: 'mt-8' })}
+        className={buttonClass({ variant: 'forest', className: 'mt-8' })}
       >
         Continue
         <ArrowIcon />

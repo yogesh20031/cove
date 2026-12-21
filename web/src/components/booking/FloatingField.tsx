@@ -19,7 +19,7 @@ type FloatingFieldProps = {
 }
 
 const control =
-  'peer w-full rounded-none border-0 border-b border-ink/30 bg-transparent pt-6.5 pb-2.5 text-lead text-ink transition-colors duration-250 focus:border-navy focus:shadow-[0_1px_0_0_var(--color-navy)] focus:outline-none aria-invalid:border-error'
+  'peer w-full rounded-none border-0 border-b border-ink/30 bg-transparent pt-6.5 pb-2.5 text-lead text-ink transition-colors duration-250 focus:border-forest focus:shadow-[0_1px_0_0_var(--color-forest)] focus:outline-none aria-invalid:border-error'
 
 // The label sits in the field until it has focus or a value, then moves up.
 const labelClass =

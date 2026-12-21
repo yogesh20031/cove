@@ -45,7 +45,7 @@ export function DayPicker({ days, selected, direction, errorId, onChoose }: DayP
               />
               <span
                 aria-hidden="true"
-                className="gap-0.5 py-3 grid justify-items-center border border-rule bg-paper text-center transition-colors duration-250 peer-checked:border-navy peer-checked:bg-navy peer-checked:text-on-navy peer-hover:border-ink/45 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text peer-disabled:bg-transparent peer-disabled:text-ink/45 peer-checked:[&>.day-weekday]:text-on-navy-soft peer-checked:[&>.day-free]:text-gold peer-disabled:[&>*]:text-ink/45"
+                className="gap-0.5 py-3 grid justify-items-center border border-rule bg-paper text-center transition-colors duration-250 peer-checked:border-forest peer-checked:bg-forest peer-checked:text-on-forest peer-hover:border-ink/45 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text peer-disabled:bg-transparent peer-disabled:text-ink/45 peer-checked:[&>.day-weekday]:text-on-forest-soft peer-checked:[&>.day-free]:text-gold peer-disabled:[&>*]:text-ink/45"
               >
                 <span className="day-weekday text-micro font-semibold tracking-[0.08em] text-ink-soft uppercase">
                   {weekdayShort}

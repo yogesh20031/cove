@@ -39,7 +39,7 @@ export default function TreatmentsPage() {
           </ul>
         </div>
       </Section>
-      <Section tone="sand" aria-labelledby="everyday-title">
+      <Section tone="sage" aria-labelledby="everyday-title">
         <div className="wrap">
           <SectionHead
             id="everyday-title"

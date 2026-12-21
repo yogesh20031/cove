@@ -10,8 +10,7 @@ type TextLinkProps<T extends string> = {
   className?: string
 }
 
-export const textLinkClass =
-  'gap-2 link-underline inline-flex items-center text-meta font-semibold text-gold-text'
+export const textLinkClass = 'gap-2 link-underline inline-flex items-center text-meta font-semibold text-link'
 
 export function TextLink<T extends string>({ href, children, className }: TextLinkProps<T>) {
   return (

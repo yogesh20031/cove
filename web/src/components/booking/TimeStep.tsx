@@ -21,7 +21,7 @@ type TimeStepProps = {
 }
 
 const arrowButton =
-  'size-11 grid cursor-pointer place-items-center border border-rule bg-paper text-ink transition-colors duration-200 hover:border-navy disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-rule'
+  'size-11 grid cursor-pointer place-items-center border border-rule bg-paper text-ink transition-colors duration-200 hover:border-forest disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:border-rule'
 
 export function TimeStep({ options, state, onPage, onDay, onTime, onWindow, onContinue }: TimeStepProps) {
   const all: DayChoice[] =
@@ -88,7 +88,7 @@ export function TimeStep({ options, state, onPage, onDay, onTime, onWindow, onCo
       <button
         type="button"
         onClick={onContinue}
-        className={buttonClass({ variant: 'navy', className: 'mt-8' })}
+        className={buttonClass({ variant: 'forest', className: 'mt-8' })}
       >
         Continue
         <ArrowIcon />

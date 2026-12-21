@@ -12,7 +12,7 @@
   z-index: -1;
   display: none;
   overflow: hidden;
-  background: var(--color-navy-deep);
+  background: var(--color-forest-deep);
 }
 .media video {
   width: 100%;
@@ -26,8 +26,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to top, rgb(10 22 38 / 0.9), rgb(10 22 38 / 0.2) 60%),
-    linear-gradient(to left, rgb(10 22 38 / 0.6), rgb(10 22 38 / 0) 40%);
+    linear-gradient(to top, rgb(11 29 22 / 0.9), rgb(11 29 22 / 0.2) 60%),
+    linear-gradient(to left, rgb(11 29 22 / 0.6), rgb(11 29 22 / 0) 40%);
 }
 .portrait {
   grid-area: portrait;
@@ -47,7 +47,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgb(10 22 38 / 0.7), rgb(10 22 38 / 0) 30%);
+  background: linear-gradient(to bottom, rgb(11 29 22 / 0.7), rgb(11 29 22 / 0) 30%);
   pointer-events: none;
 }
 .panel {
@@ -91,8 +91,8 @@
   }
   .portrait::after {
     background:
-      linear-gradient(to bottom, rgb(10 22 38 / 0.75), rgb(10 22 38 / 0) 25%),
-      linear-gradient(to right, rgb(10 22 38 / 0.35), rgb(10 22 38 / 0) 30%);
+      linear-gradient(to bottom, rgb(11 29 22 / 0.75), rgb(11 29 22 / 0) 25%),
+      linear-gradient(to right, rgb(11 29 22 / 0.35), rgb(11 29 22 / 0) 30%);
   }
   /* The panel straddles the seam between copy and photo, tying the two halves together. */
   .panel {

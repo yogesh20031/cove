@@ -17,7 +17,7 @@ export function TreatmentStage({
   return (
     <div
       aria-hidden="true"
-      className="sticky top-[calc(var(--spacing-header)+2rem)] mt-6 hidden aspect-[4/5] w-[min(100%,27rem)] justify-self-end overflow-hidden bg-sand lg:block"
+      className="sticky top-[calc(var(--spacing-header)+2rem)] mt-6 hidden aspect-[4/5] w-[min(100%,27rem)] justify-self-end overflow-hidden bg-sage lg:block"
     >
       {treatments.map((treatment, index) => (
         <figure key={treatment.id} className={cn(styles.figure, index === current && styles.shown)}>

@@ -22,7 +22,7 @@ const fee = EVERYDAY_PRICES.rows.find((row) => row.id === 'emergency')
 export default function EmergencyPage() {
   return (
     <>
-      <PageIntro tone="navy" title={EMERGENCY.title} lede={emergencyPromise()}>
+      <PageIntro tone="forest" title={EMERGENCY.title} lede={emergencyPromise()}>
         <a
           href={PRACTICE.phone.href}
           className={buttonClass({ className: 'min-h-16 w-full text-large sm:w-auto sm:px-10' })}
@@ -34,7 +34,7 @@ export default function EmergencyPage() {
           Or message us on WhatsApp
         </ExternalLink>
         {fee && (
-          <p className="w-full text-small text-on-navy-soft">
+          <p className="w-full text-small text-on-forest-soft">
             Emergency appointment {fee.price}. {EMERGENCY.afterHours}
           </p>
         )}

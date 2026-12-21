@@ -24,7 +24,7 @@ export function BookingCta({
       <SplitHeading as="h2" id={id} className="max-w-[14ch] text-visit">
         {title}
       </SplitHeading>
-      <p data-reveal className="mt-7 mb-10 max-w-128 text-large text-on-navy-soft">
+      <p data-reveal className="mt-7 mb-10 max-w-128 text-large text-on-forest-soft">
         {lede}
       </p>
       <div data-reveal className="gap-x-8 gap-y-5 flex flex-wrap items-center">

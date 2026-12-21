@@ -41,7 +41,7 @@ export function Confirmation({ confirmation, phone }: ConfirmationProps) {
       aria-labelledby="confirm-title"
       className={`mx-auto max-w-184 ${styles.confirm}`}
     >
-      <svg viewBox="0 0 64 64" aria-hidden="true" className={`size-16 text-gold-text ${styles.mark}`}>
+      <svg viewBox="0 0 64 64" aria-hidden="true" className={`size-16 text-link ${styles.mark}`}>
         <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" strokeWidth="1.5" />
         <path
           d="m20 33 8 8 16-17"

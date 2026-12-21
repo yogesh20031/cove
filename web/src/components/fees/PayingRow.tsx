@@ -19,7 +19,7 @@ export function PayingRow() {
             key={title}
             className="gap-x-4 grid grid-cols-[auto_1fr] content-start lg:px-8 lg:first:pl-0 lg:[&+li]:border-l lg:[&+li]:border-rule"
           >
-            <Icon className="row-span-2 mt-0.5 size-6 text-gold-text" />
+            <Icon className="row-span-2 mt-0.5 size-6 text-link" />
             <h3 className="font-semibold">{title}</h3>
             <p className="mt-1.5 text-meta text-ink-soft">{text}</p>
           </li>

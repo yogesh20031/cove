@@ -7,7 +7,7 @@ export function LegalDocument({ page }: { page: LegalPage }) {
   return (
     <>
       <PageIntro title={page.title} lede={page.lede} back={{ href: '/', label: 'Back to home' }}>
-        <Placeholder className="max-w-144 bg-sand px-4 py-3.5">{LEGAL_PLACEHOLDER_NOTE}</Placeholder>
+        <Placeholder className="max-w-144 bg-sage px-4 py-3.5">{LEGAL_PLACEHOLDER_NOTE}</Placeholder>
       </PageIntro>
       <div className="wrap gap-10 pb-section grid lg:grid-cols-[12rem_minmax(0,42rem)] lg:items-start lg:gap-24">
         <nav

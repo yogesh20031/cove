@@ -34,14 +34,14 @@ export default function OurDentistPage() {
             <Credentials full />
             <ExternalLink
               href={DENTIST.registerUrl}
-              className="link-underline text-meta font-semibold text-gold-text"
+              className="link-underline text-meta font-semibold text-link"
             >
               Check the registration on the Ahpra public register
             </ExternalLink>
           </div>
         </div>
       </Section>
-      <Section tone="sand" aria-labelledby="career-title">
+      <Section tone="sage" aria-labelledby="career-title">
         <div className="wrap">
           <Split id="career-title" title="How Dr Okafor works">
             {DENTIST.approach.map((paragraph) => (

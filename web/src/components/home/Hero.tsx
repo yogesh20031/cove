@@ -14,9 +14,9 @@ export function Hero() {
     <section
       id="hero"
       data-hero
-      data-tone="navy"
+      data-tone="forest"
       aria-labelledby="hero-title"
-      className={cn(styles.hero, 'relative isolate overflow-hidden bg-navy text-on-navy')}
+      className={cn(styles.hero, 'relative isolate overflow-hidden bg-forest text-on-forest')}
     >
       <HeroVideo poster={PHOTOS.heroPoster.src.src} />
       <div className={cn(styles.copy, 'px-gutter pt-11 pb-10')}>
@@ -28,7 +28,7 @@ export function Hero() {
             <span className="block">a natural smile.</span>
           </span>
         </h1>
-        <p className="mt-6 mb-9 max-w-136 intro-lede text-lede text-on-navy-soft">
+        <p className="mt-6 mb-9 max-w-136 intro-lede text-lede text-on-forest-soft">
           Cosmetic and general dentistry by the water in Bondi. Veneers, implants, Invisalign and gentle
           everyday care, planned around your face and your pace by Dr&nbsp;Amara&nbsp;Okafor.
         </p>

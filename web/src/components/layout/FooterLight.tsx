@@ -17,10 +17,10 @@ export function FooterLight({ children }: { children: ReactNode }) {
   return (
     <footer
       ref={footer}
-      data-tone="navy-deep"
+      data-tone="forest-deep"
       className={cn(
         styles.footer,
-        'bg-navy-deep text-on-navy max-md:pb-[calc(3.5rem+env(safe-area-inset-bottom))]',
+        'bg-forest-deep text-on-forest max-md:pb-[calc(3.5rem+env(safe-area-inset-bottom))]',
       )}
     >
       <div className={styles.rule} aria-hidden="true" />

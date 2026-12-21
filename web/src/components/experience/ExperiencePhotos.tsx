@@ -24,7 +24,7 @@ export function ExperiencePhotos() {
         className={cn(
           reveal.curtain,
           reveal.late,
-          'col-start-6 col-end-13 row-start-1 mt-[45%] overflow-hidden border-10 border-sand',
+          'col-start-6 col-end-13 row-start-1 mt-[45%] overflow-hidden border-10 border-sage',
         )}
       >
         <Image

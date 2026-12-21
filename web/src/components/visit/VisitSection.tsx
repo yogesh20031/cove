@@ -11,7 +11,7 @@ import { VisitInfo } from './VisitInfo'
 // Call to action beside the Bondi photo (two blocks of similar weight), then the practical details in a row.
 export function VisitSection() {
   return (
-    <Section tone="navy" aria-labelledby="visit-title">
+    <Section tone="forest" aria-labelledby="visit-title">
       <div className="wrap">
         <div className="gap-20 grid xl:grid-cols-2 xl:items-center xl:gap-[clamp(4rem,7vw,7rem)]">
           <BookingCta id="visit-title" />

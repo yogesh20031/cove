@@ -71,7 +71,7 @@ export function HeroVideo({ poster }: { poster: string }) {
         type="button"
         onClick={toggle}
         aria-label={playing ? 'Pause background video' : 'Play background video'}
-        className={`${styles.videoToggle} size-11 place-items-center rounded-full border border-on-navy/30 bg-navy-deep/55 text-on-navy transition-colors hover:border-gold hover:bg-navy-deep/80`}
+        className={`${styles.videoToggle} size-11 place-items-center rounded-full border border-on-forest/30 bg-forest-deep/55 text-on-forest transition-colors hover:border-gold hover:bg-forest-deep/80`}
       >
         {playing ? <PauseIcon /> : <PlayIcon />}
       </button>

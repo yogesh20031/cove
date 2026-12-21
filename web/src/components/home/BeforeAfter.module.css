@@ -6,7 +6,7 @@
   cursor: ew-resize;
   user-select: none;
   touch-action: pan-y;
-  background: var(--color-navy-deep);
+  background: var(--color-forest-deep);
 }
 .image {
   object-fit: cover;
@@ -40,7 +40,7 @@
   transform: translate(-50%, -50%);
   border: 1px solid var(--color-gold);
   border-radius: 50%;
-  background: var(--color-navy);
+  background: var(--color-forest);
   color: var(--color-gold);
   box-shadow: 0 10px 30px -8px rgb(0 0 0 / 0.5);
   transition: transform 300ms var(--ease-out);

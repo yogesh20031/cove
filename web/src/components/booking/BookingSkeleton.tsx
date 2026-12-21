@@ -15,11 +15,11 @@ export function BookingSkeleton() {
         <div className="border-b border-rule">
           {[1, 2, 3].map((step) => (
             <div key={step} className="border-t border-rule py-10">
-              <div className="h-7 w-56 bg-sand" />
+              <div className="h-7 w-56 bg-sage" />
             </div>
           ))}
         </div>
-        <div className="h-120 bg-navy" />
+        <div className="h-120 bg-forest" />
       </div>
     </div>
   )

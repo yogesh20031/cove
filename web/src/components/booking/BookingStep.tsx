@@ -37,7 +37,7 @@ export function BookingStep({ step, title, open, done, value, subject, onEdit, c
             'serif leading-[1.1] transition-[color,font-size] duration-300 ease-out',
             closed ? 'text-[clamp(1.35rem,2vw,1.6rem)] text-ink-soft' : 'text-[clamp(1.75rem,3vw,2.4rem)]',
             // Half strength still reads as "not yet" while passing contrast for large text.
-            !open && !done && 'text-ink/50',
+            !open && !done && 'text-ink/70', // 4.6:1 on ivory; /50 fails on the lighter green ink
           )}
         >
           {title}

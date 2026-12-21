@@ -1,16 +1,16 @@
 import { cn } from '@/lib/cn'
 
 export type ButtonStyle = {
-  variant?: 'gold' | 'navy' | 'outline-navy'
+  variant?: 'gold' | 'forest' | 'outline-forest'
   size?: 'md' | 'sm'
   block?: boolean
   className?: string
 }
 
 const variants = {
-  gold: 'shine bg-gold text-navy hover:bg-gold-soft',
-  navy: 'bg-navy text-on-navy hover:bg-navy-hover [&_svg]:text-gold',
-  'outline-navy': 'border-navy-line text-on-navy hover:border-gold [&_svg]:text-gold',
+  gold: 'shine bg-gold text-forest hover:bg-gold-soft',
+  forest: 'bg-forest text-on-forest hover:bg-forest-hover [&_svg]:text-gold',
+  'outline-forest': 'border-forest-line text-on-forest hover:border-gold [&_svg]:text-gold',
 } as const
 
 const sizes = {

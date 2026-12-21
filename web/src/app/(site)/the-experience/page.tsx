@@ -18,7 +18,7 @@ export default function ExperiencePage() {
   return (
     <>
       <PageIntro title="The Bharosa experience" lede={EXPERIENCE_INTRO} />
-      <Section tone="sand" aria-labelledby="journey-title">
+      <Section tone="sage" aria-labelledby="journey-title">
         <div className="wrap">
           <h2 id="journey-title" className="sr-only">
             How a visit works

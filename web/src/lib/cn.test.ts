@@ -12,6 +12,6 @@ describe('cn', () => {
     expect(cn('px-gutter', 'px-4')).toBe('px-4')
   })
   it('merges brand colours', () => {
-    expect(cn('bg-navy', 'bg-ivory')).toBe('bg-ivory')
+    expect(cn('bg-forest', 'bg-ivory')).toBe('bg-ivory')
   })
 })

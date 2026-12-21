@@ -31,7 +31,7 @@ export function CalendarDownload({ confirmation, startUtc, endUtc }: CalendarDow
   }
 
   return (
-    <button type="button" onClick={download} className={buttonClass({ variant: 'navy' })}>
+    <button type="button" onClick={download} className={buttonClass({ variant: 'forest' })}>
       <CalendarIcon />
       Add to calendar
     </button>

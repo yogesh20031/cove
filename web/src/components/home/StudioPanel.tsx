@@ -30,7 +30,7 @@ export function StudioPanel({ panel, open, ref, onOpen, onKeyDown }: StudioPanel
       <Image src={panel.photo.src} alt={panel.photo.alt} fill sizes="(min-width: 60rem) 60vw, 100vw" />
       <div id={captionId} className={styles.caption}>
         <h3 className="serif text-title">{panel.name}</h3>
-        <p className="mt-1.5 max-w-104 text-meta text-on-navy-soft">{panel.caption}</p>
+        <p className="mt-1.5 max-w-104 text-meta text-on-forest-soft">{panel.caption}</p>
       </div>
     </li>
   )

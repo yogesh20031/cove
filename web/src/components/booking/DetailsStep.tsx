@@ -68,7 +68,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
                 onChange={() => onChange({ field: 'firstVisit', value })}
                 className="peer inset-0 m-0 absolute cursor-pointer opacity-0"
               />
-              <span className="min-h-11 px-5 relative grid place-items-center border border-rule bg-paper text-meta transition-colors duration-250 peer-checked:z-1 peer-checked:border-navy peer-checked:bg-navy peer-checked:text-on-navy peer-focus-visible:z-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text">
+              <span className="min-h-11 px-5 relative grid place-items-center border border-rule bg-paper text-meta transition-colors duration-250 peer-checked:z-1 peer-checked:border-forest peer-checked:bg-forest peer-checked:text-on-forest peer-focus-visible:z-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text">
                 {label}
               </span>
             </label>
@@ -87,7 +87,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
         />
         <span
           aria-hidden="true"
-          className="mt-0.5 h-6 w-11 relative rounded-full bg-ink/20 transition-colors duration-300 after:top-[0.2rem] after:left-[0.2rem] after:size-[1.1rem] after:absolute after:rounded-full after:bg-paper after:shadow-sm after:transition-[translate,background-color] after:duration-350 after:ease-out peer-checked:bg-navy peer-checked:after:translate-x-5 peer-checked:after:bg-gold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text"
+          className="mt-0.5 h-6 w-11 relative rounded-full bg-ink/20 transition-colors duration-300 after:top-[0.2rem] after:left-[0.2rem] after:size-[1.1rem] after:absolute after:rounded-full after:bg-paper after:shadow-sm after:transition-[translate,background-color] after:duration-350 after:ease-out peer-checked:bg-forest peer-checked:after:translate-x-5 peer-checked:after:bg-gold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-gold-text"
         />
         <span className="gap-0.5 grid text-small text-ink-soft">
           <strong className="text-meta font-semibold text-ink">I feel nervous about the dentist</strong>
@@ -108,7 +108,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
 
       <p className="mt-8 max-w-144 text-label text-ink-soft">
         {BOOKING_COPY.collection} See our{' '}
-        <ExternalLink href="/privacy" className="font-semibold text-gold-text underline underline-offset-3">
+        <ExternalLink href="/privacy" className="font-semibold text-link underline underline-offset-3">
           privacy policy
         </ExternalLink>
         .
@@ -126,7 +126,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
             onChange={(event) => onChange({ field: 'consent', value: event.target.checked })}
             aria-invalid={errors.consent ? true : undefined}
             aria-describedby={errors.consent ? 'consent-error' : undefined}
-            className="peer size-5 cursor-pointer appearance-none border border-ink/40 transition-colors duration-200 checked:border-navy checked:bg-navy focus-visible:outline-gold-text aria-invalid:border-error"
+            className="peer size-5 cursor-pointer appearance-none border border-ink/40 transition-colors duration-200 checked:border-forest checked:bg-forest focus-visible:outline-gold-text aria-invalid:border-error"
           />
           <CheckIcon className="pointer-events-none absolute inset-0 m-auto size-4 scale-0 text-gold transition-transform duration-200 ease-out peer-checked:scale-100" />
         </span>

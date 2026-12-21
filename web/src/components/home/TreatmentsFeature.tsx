@@ -100,11 +100,7 @@ export function TreatmentsFeature() {
             }
             className="gap-2 mt-5 inline-flex items-center py-2 text-label font-semibold text-ink-soft hover:text-ink"
           >
-            {state.stopped ? (
-              <PlayIcon className="text-gold-text" />
-            ) : (
-              <PauseIcon className="text-gold-text" />
-            )}
+            {state.stopped ? <PlayIcon className="text-link" /> : <PauseIcon className="text-link" />}
             {state.stopped ? 'Play' : 'Pause'}
           </button>
         )}

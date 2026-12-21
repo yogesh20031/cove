@@ -16,7 +16,7 @@ const SWEEP = [50, 18, 82, 50]
 const SWEEP_MS = 2600
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2)
 const label =
-  'absolute top-5 bg-navy-deep/72 px-3 py-1.5 text-micro font-semibold tracking-[0.16em] text-on-navy uppercase pointer-events-none'
+  'absolute top-5 bg-forest-deep/72 px-3 py-1.5 text-micro font-semibold tracking-[0.16em] text-on-forest uppercase pointer-events-none'
 
 export function BeforeAfter({ before, after, alt }: BeforeAfterProps) {
   const root = useRef<HTMLDivElement>(null)

@@ -16,8 +16,8 @@ type BookingBarProps = {
 export function BookingBar({ text, openStep, submitLabel, pending, alert, onContinue }: BookingBarProps) {
   return (
     <div
-      data-tone="navy"
-      className="bottom-0 inset-x-0 px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] fixed z-60 border-t border-navy-line bg-navy text-on-navy lg:hidden"
+      data-tone="forest"
+      className="bottom-0 inset-x-0 px-gutter pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] fixed z-60 border-t border-forest-line bg-forest text-on-forest lg:hidden"
     >
       <div role="alert">{alert && <p className="mb-2 text-label text-error-blush">{alert}</p>}</div>
       <div className="gap-4 flex items-center justify-between">
@@ -25,7 +25,7 @@ export function BookingBar({ text, openStep, submitLabel, pending, alert, onCont
         <a
           href={PRACTICE.phone.href}
           aria-label={`Call ${PRACTICE.name} on ${PRACTICE.phone.display}`}
-          className="size-11 grid flex-none place-items-center border border-navy-line text-gold"
+          className="size-11 grid flex-none place-items-center border border-forest-line text-gold"
         >
           <PhoneIcon className="size-5" />
         </a>

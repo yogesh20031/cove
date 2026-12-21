@@ -8,7 +8,7 @@ export default function ErrorPage({ unstable_retry }: { unstable_retry: () => vo
   return (
     <main id="main" className="min-h-svh">
       <PageIntro title="Something went wrong on our side." lede="Try again, or call us and we’ll help.">
-        <Button variant="navy" onClick={() => unstable_retry()}>
+        <Button variant="forest" onClick={() => unstable_retry()}>
           Try again
         </Button>
         <a href={PRACTICE.phone.href} className="link-underline font-semibold">

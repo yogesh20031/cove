@@ -20,7 +20,7 @@ export default function GlobalError({ unstable_retry }: { unstable_retry: () => 
           <button
             type="button"
             onClick={() => unstable_retry()}
-            className="mt-8 min-h-13 bg-navy px-7 font-semibold text-on-navy"
+            className="mt-8 min-h-13 bg-forest px-7 font-semibold text-on-forest"
           >
             Try again
           </button>

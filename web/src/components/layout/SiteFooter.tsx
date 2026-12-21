@@ -9,7 +9,7 @@ import styles from './FooterLight.module.css'
 import { FooterLinkList, type FooterItem } from './FooterLinkList'
 import { SocialLinks } from './SocialLinks'
 
-const label = cn(styles.label, 'text-label font-semibold text-on-navy-label')
+const label = cn(styles.label, 'text-label font-semibold text-on-forest-label')
 
 const studio: readonly FooterItem[] = FOOTER_STUDIO.map((item) => ({ ...item, internal: true }))
 
@@ -35,10 +35,10 @@ export function SiteFooter() {
             © <CopyrightYear /> {PRACTICE.name}
           </p>
           <SocialLinks />
-          <p data-rise className="mt-6 max-w-88 text-meta text-on-navy-soft">
+          <p data-rise className="mt-6 max-w-88 text-meta text-on-forest-soft">
             {PRACTICE.tagline}
           </p>
-          <p data-rise className="mt-2 text-caption text-on-navy-soft">
+          <p data-rise className="mt-2 text-caption text-on-forest-soft">
             {DENTIST.name}, general dentist, AHPRA {PRACTICE.ahpra}
           </p>
         </div>
@@ -52,7 +52,7 @@ export function SiteFooter() {
           <p className={label} data-label>
             Visit
           </p>
-          <ul className="text-on-navy-soft">
+          <ul className="text-on-forest-soft">
             <li data-rise className="py-1.5">
               {line1}
               <br />
