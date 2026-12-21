@@ -1,4 +1,5 @@
 import { money } from './format'
+import { PAYMENT_TERMS } from './practice'
 import { TREATMENTS } from './treatments'
 import { emergencyPromise } from './wording'
 
@@ -20,21 +21,21 @@ export const EVERYDAY_PRICES: PriceGroupData = {
       id: 'checkup',
       name: 'Check-up, scale & clean',
       note: 'Exam, X-rays if due, and a gentle hygiene clean',
-      price: `from ${money(240)}`,
+      price: `from ${money(2400)}`,
       placeholder: true,
     },
     {
       id: 'emergency',
       name: 'Emergency appointment',
       note: emergencyPromise(),
-      price: `from ${money(180)}`,
+      price: `from ${money(1800)}`,
       placeholder: true,
     },
     {
       id: 'child',
       name: 'Children’s check-up',
       note: 'Ask about the Child Dental Benefits Schedule',
-      price: `from ${money(120)}`,
+      price: `from ${money(1200)}`,
       placeholder: true,
     },
   ],
@@ -71,8 +72,7 @@ export const CONSULT_CARD = {
   ],
 } as const
 
-export const PAYMENT_PLAN =
-  'Spread treatment over $1,500 across up to 12 months, agreed before anything is booked.'
+export const PAYMENT_PLAN = `Spread treatment over ${money(PAYMENT_TERMS.from)} across up to ${PAYMENT_TERMS.months} months, agreed before anything is booked.`
 
 export const PAYING = [
   {

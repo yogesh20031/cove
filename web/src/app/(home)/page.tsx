@@ -1,5 +1,6 @@
 import { DentistIntro } from '@/components/home/DentistIntro'
-import { ExperienceSection } from '@/components/home/ExperienceSection'
+// Experience section is switched off for now. To bring it back, restore this import and the line below.
+// import { ExperienceSection } from '@/components/home/ExperienceSection'
 import { FactsStrip } from '@/components/home/FactsStrip'
 import { FeaturedQuestions } from '@/components/home/FeaturedQuestions'
 import { FeesSection } from '@/components/home/FeesSection'
@@ -24,7 +25,7 @@ export default function HomePage() {
       <FactsStrip />
       <TreatmentsSection />
       <DentistIntro />
-      <ExperienceSection />
+      {/* <ExperienceSection /> */}
       <FeesSection />
       <SmileStudy />
       <StudioSection />

@@ -32,7 +32,7 @@ export const PRIVACY: LegalPage = {
       heading: 'What we collect',
       body: [
         [
-          'When you book, we ask for your name, mobile, email, whether you’ve been to Cove before, and anything you choose to tell us. At your visit we keep clinical records, as every dental practice must.',
+          'When you book, we ask for your name, mobile, email, whether you’ve been to Bharosa before, and anything you choose to tell us. At your visit we keep clinical records, as every dental practice must.',
         ],
       ],
     },
@@ -43,7 +43,7 @@ export const PRIVACY: LegalPage = {
         [
           'To arrange and confirm your appointment, send reminders, and provide your care. We don’t sell your information or use it for advertising.',
         ],
-        ['Your booking request is sent to the Cove team by email. It isn’t stored on this website.'],
+        ['Your booking request is sent to the Bharosa team by email. It isn’t stored on this website.'],
       ],
     },
     {
@@ -51,7 +51,7 @@ export const PRIVACY: LegalPage = {
       heading: 'Who can see it',
       body: [
         [
-          'The Cove team, and the providers that run our booking and records systems, under agreements that keep it private. We share clinical information with another practitioner or your health fund only with your consent, or when the law requires it.',
+          'The Bharosa team, and the providers that run our booking and records systems, under agreements that keep it private. We share clinical information with another practitioner or your health fund only with your consent, or when the law requires it.',
         ],
       ],
     },

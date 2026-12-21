@@ -22,7 +22,7 @@ export type Photo = { src: StaticImageData; alt: string }
 export const PHOTOS = {
   heroSmile: { src: heroSmile, alt: 'A woman smiling in warm, dappled sunlight' },
   heroPoster: { src: heroPoster, alt: '' },
-  dentist: { src: dentistPortrait, alt: 'Dr Amara Okafor, principal dentist at Cove Dental' },
+  dentist: { src: dentistPortrait, alt: 'Dr Amara Okafor, principal dentist at Bharosa Dental Care' },
   experienceDawn: { src: experienceDawn, alt: 'An ocean pool at first light' },
   experiencePool: { src: experiencePool, alt: 'Bondi Icebergs pool and the open sea on a clear morning' },
   bondi: { src: locationBondi, alt: 'Aerial view of Bondi Beach and the Icebergs ocean pool' },

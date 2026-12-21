@@ -21,7 +21,8 @@ const HOURS: readonly OpeningHours[] = [
 const CLOSURES: readonly DayId[] = ['2026-12-25', '2026-12-26', '2026-12-28', '2027-01-01', '2027-01-26']
 
 export const PRACTICE = {
-  name: 'Cove Dental',
+  name: 'Bharosa Dental Care',
+  shortName: 'Bharosa',
   tagline: 'A private dental studio by the water in Bondi Beach.',
   phone: { display: '02 9000 0000', href: 'tel:+61290000000' },
   whatsapp: 'https://wa.me/61400000000',
@@ -34,4 +35,7 @@ export const PRACTICE = {
   placeholder: true,
 } as const
 
-export const CONSULTATION = { fee: 250, minutes: 45, creditMonths: 6 } as const
+/** Treatment above this amount can be paid over time. */
+export const PAYMENT_TERMS = { from: 15000, months: 12 } as const
+
+export const CONSULTATION = { fee: 2500, minutes: 45, creditMonths: 6 } as const

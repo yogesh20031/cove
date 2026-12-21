@@ -25,7 +25,7 @@ export function CalendarDownload({ confirmation, startUtc, endUtc }: CalendarDow
     const url = URL.createObjectURL(new Blob([file], { type: 'text/calendar' }))
     const link = document.createElement('a')
     link.href = url
-    link.download = 'cove-dental-visit.ics'
+    link.download = 'bharosa-dental-care-visit.ics'
     link.click()
     URL.revokeObjectURL(url)
   }

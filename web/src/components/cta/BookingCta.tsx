@@ -15,7 +15,7 @@ type BookingCtaProps = {
 export function BookingCta({
   id,
   title = 'Your first visit starts with a conversation.',
-  bookLabel = 'Book a consultation',
+  bookLabel = 'Book an appointment',
   bookHref = '/book',
   lede = visitLede(),
 }: BookingCtaProps) {

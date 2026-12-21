@@ -84,7 +84,7 @@ export function SiteHeader({ variant }: { variant: HeaderVariant }) {
             </span>
           </a>
           <ButtonLink href="/book" size="sm" arrow={false} className="hidden md:inline-flex">
-            Book a consultation
+            Book an appointment
           </ButtonLink>
           <button
             ref={toggleRef}

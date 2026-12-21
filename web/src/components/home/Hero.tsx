@@ -33,7 +33,7 @@ export function Hero() {
           everyday care, planned around your face and your pace by Dr&nbsp;Amara&nbsp;Okafor.
         </p>
         <div className="gap-x-8 gap-y-4 flex flex-wrap items-center intro-actions">
-          <ButtonLink href="/book">Book a consultation</ButtonLink>
+          <ButtonLink href="/book">Book an appointment</ButtonLink>
           <Link
             href="/treatments"
             className="border-b border-gold py-2 text-meta font-semibold transition-colors hover:text-gold"

@@ -15,20 +15,20 @@ export function MobileBar() {
         href="/book"
         className="grid min-h-14 place-items-center bg-gold text-meta font-semibold text-navy"
       >
-        Book a consultation
+        Book an appointment
       </Link>
       <a
         href={PRACTICE.whatsapp}
         target="_blank"
         rel="noopener"
-        aria-label="WhatsApp Cove Dental"
+        aria-label="WhatsApp Bharosa Dental Care"
         className={cell}
       >
         <ChatIcon />
       </a>
       <a
         href={PRACTICE.phone.href}
-        aria-label={`Call Cove Dental on ${PRACTICE.phone.display}`}
+        aria-label={`Call Bharosa Dental Care on ${PRACTICE.phone.display}`}
         className={cell}
       >
         <PhoneIcon />

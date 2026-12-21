@@ -12,7 +12,7 @@ const ICONS: Record<Social['id'], typeof ChatIcon> = {
 
 export function SocialLinks() {
   return (
-    <ul className="gap-3 flex" aria-label="Cove Dental elsewhere">
+    <ul className="gap-3 flex" aria-label="Bharosa Dental Care elsewhere">
       {SOCIALS.map(({ id, label, url }) => {
         if (!url) return null
         const Icon = ICONS[id]

@@ -15,7 +15,7 @@ function baselineOf(font: string) {
   const context = document.createElement('canvas').getContext('2d')
   if (!context) return 0.8
   context.font = font
-  const { fontBoundingBoxAscent: ascent, fontBoundingBoxDescent: descent } = context.measureText('Cove')
+  const { fontBoundingBoxAscent: ascent, fontBoundingBoxDescent: descent } = context.measureText('Bharosa')
   if (!(ascent > 0) || !(descent >= 0)) return 0.8
   return clampTo(((100 - ascent - descent) / 2 + ascent) / 100, 0.5, 1.2)
 }

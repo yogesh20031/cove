@@ -10,7 +10,7 @@ export function ExperienceSection() {
   return (
     <Section tone="sand" aria-labelledby="experience-title">
       <div className="wrap">
-        <SectionHead id="experience-title" title="The Cove experience" intro={EXPERIENCE_INTRO} />
+        <SectionHead id="experience-title" title="The Bharosa experience" intro={EXPERIENCE_INTRO} />
         <div className="gap-16 grid lg:grid-cols-2 lg:items-center lg:gap-24">
           <Journey />
           <ExperiencePhotos />

@@ -1,4 +1,5 @@
-import { PRACTICE } from './practice'
+import { money } from './format'
+import { PAYMENT_TERMS, PRACTICE } from './practice'
 import { consultationFaqAnswer, emergencyFaqAnswer } from './wording'
 
 export type FaqGroup = 'fees' | 'visit' | 'treatments' | 'emergencies' | 'children'
@@ -41,8 +42,7 @@ export const FAQS: readonly Faq[] = [
     group: 'fees',
     featured: true,
     question: 'Do you offer payment plans?',
-    answer:
-      'Yes. Treatment over $1,500 can be spread over up to 12 months, interest-free. We’ll go through it with you before anything is booked.',
+    answer: `Yes. Treatment over ${money(PAYMENT_TERMS.from)} can be spread over up to ${PAYMENT_TERMS.months} months, interest-free. We’ll go through it with you before anything is booked.`,
   },
   {
     id: 'emergency',

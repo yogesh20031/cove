@@ -16,7 +16,7 @@ export default function NotFound() {
       >
         <ButtonLink href="/">Back to home</ButtonLink>
         <TextLink href="/treatments">Treatments</TextLink>
-        <TextLink href="/book">Book a consultation</TextLink>
+        <TextLink href="/book">Book an appointment</TextLink>
       </PageIntro>
     </SiteShell>
   )

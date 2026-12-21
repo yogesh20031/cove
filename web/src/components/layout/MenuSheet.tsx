@@ -34,7 +34,7 @@ export function MenuSheet({ id, ref, pathname, open, onNavigate }: MenuSheetProp
       </nav>
       <div className="gap-5 grid" onClick={onNavigate}>
         <ButtonLink href="/book" block>
-          Book a consultation
+          Book an appointment
         </ButtonLink>
         <a
           href={PRACTICE.phone.href}

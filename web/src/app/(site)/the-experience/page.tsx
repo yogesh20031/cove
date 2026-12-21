@@ -17,7 +17,7 @@ export const metadata = pageMetadata('/the-experience', SEO.experience)
 export default function ExperiencePage() {
   return (
     <>
-      <PageIntro title="The Cove experience" lede={EXPERIENCE_INTRO} />
+      <PageIntro title="The Bharosa experience" lede={EXPERIENCE_INTRO} />
       <Section tone="sand" aria-labelledby="journey-title">
         <div className="wrap">
           <h2 id="journey-title" className="sr-only">

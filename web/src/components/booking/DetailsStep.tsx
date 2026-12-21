@@ -56,7 +56,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
       </div>
 
       <fieldset className="mt-9">
-        <legend className="mb-3 text-small font-semibold">Have you been to Cove before?</legend>
+        <legend className="mb-3 text-small font-semibold">Have you been to Bharosa before?</legend>
         <div className="flex flex-wrap">
           {VISITED.map(({ value, label }) => (
             <label key={value} className="relative [&+label]:-ml-px">
@@ -131,7 +131,7 @@ export function DetailsStep({ details, errors, onChange }: DetailsStepProps) {
           <CheckIcon className="pointer-events-none absolute inset-0 m-auto size-4 scale-0 text-gold transition-transform duration-200 ease-out peer-checked:scale-100" />
         </span>
         <span>
-          I agree to Cove Dental contacting me about this booking, as described in the privacy policy.
+          I agree to Bharosa Dental Care contacting me about this booking, as described in the privacy policy.
         </span>
       </label>
       <FieldError id="consent-error" message={errors.consent} />

@@ -43,7 +43,7 @@ export const VISIT_BY_ID: Readonly<Record<VisitId, Visit>> = {
     name: 'Check-up & clean',
     line: 'Exam, X-rays if due, and a gentle hygiene clean.',
     minutes: 60,
-    feeLabel: `from ${money(240)}`,
+    feeLabel: `from ${money(2400)}`,
     feeNote: 'HICAPS on the day, so you only pay the gap',
   },
   child: {
@@ -52,7 +52,7 @@ export const VISIT_BY_ID: Readonly<Record<VisitId, Visit>> = {
     name: 'Children’s check-up',
     line: 'For children and teens, with a parent or carer.',
     minutes: 30,
-    feeLabel: `from ${money(120)}`,
+    feeLabel: `from ${money(1200)}`,
     feeNote: 'Ask us about the Child Dental Benefits Schedule',
   },
 }

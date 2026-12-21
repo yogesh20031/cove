@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(env.SITE_URL),
   twitter: { card: 'summary_large_image' },
   title: {
-    default: 'Cove Dental · Private dental studio in Bondi Beach',
-    template: '%s · Cove Dental, Bondi Beach',
+    default: 'Bharosa Dental Care · Private dental studio in Bondi Beach',
+    template: '%s · Bharosa Dental Care, Bondi Beach',
   },
 }
 

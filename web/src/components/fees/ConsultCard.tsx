@@ -39,7 +39,7 @@ export function ConsultCard({ className }: { className?: string }) {
         ))}
       </ul>
       <ButtonLink href="/book" block>
-        Book a consultation
+        Book an appointment
       </ButtonLink>
     </article>
   )

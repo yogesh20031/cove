@@ -3,14 +3,14 @@ import { PRACTICE } from './practice'
 import { consultationFee } from './wording'
 
 export const BOOKING_COPY = {
-  title: 'Book a visit',
+  title: 'Book an appointment',
   ledeLive: `A ${consultationFee()} consultation with Dr Amara Okafor, or a check-up for you or your child. Choose a time and we’ll text to confirm within the hour, during opening hours.`,
   ledeRequest:
     'Choose a day that suits you and we’ll text to confirm a time within the hour, during opening hours.',
   noScript: `Booking online needs JavaScript. Call ${PRACTICE.phone.display} or message us on WhatsApp and we’ll book you in.`,
   notes: ['Free to change or cancel up to 24 hours before', 'HICAPS on the day, so you only pay the gap'],
   collection:
-    'We use these details only to arrange your visit. They’re sent to the Cove team by email and aren’t stored on this website.',
+    'We use these details only to arrange your visit. They’re sent to the Bharosa team by email and aren’t stored on this website.',
   noteHint: 'Please don’t include medical details here. We’ll ask for those privately at your visit.',
   taken: 'That time was just taken. Please choose another.',
   blocked: `We couldn’t check this request. Please try again, or call ${PRACTICE.phone.display}.`,

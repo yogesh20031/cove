@@ -1,4 +1,4 @@
-# Cove Dental website
+# Bharosa Dental Care website
 
 Next.js 16 app. Read `../plan.md` first.
 

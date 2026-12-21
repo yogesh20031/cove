@@ -16,7 +16,7 @@ export function TreatmentIndexRow({ treatment }: { treatment: Treatment }) {
         <p className="mt-2 max-w-120 text-ink-soft">{treatment.summary}</p>
         <div className="gap-x-8 gap-y-3 mt-5 flex flex-wrap">
           <TextLink href={`/treatments/${treatment.slug}`}>About {treatment.shortName}</TextLink>
-          <TextLink href={`/book?visit=${treatment.id}`}>Book a consultation</TextLink>
+          <TextLink href={`/book?visit=${treatment.id}`}>Book an appointment</TextLink>
         </div>
       </div>
       <dl className="gap-3 grid content-start sm:col-start-2 lg:col-start-auto lg:text-right">

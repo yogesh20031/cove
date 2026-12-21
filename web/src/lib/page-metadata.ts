@@ -6,6 +6,13 @@ export function pageMetadata<T extends string>(path: Route<T>, { title, descript
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, siteName: 'Cove Dental', locale: 'en_AU', type: 'website' },
+    openGraph: {
+      title,
+      description,
+      url: path,
+      siteName: 'Bharosa Dental Care',
+      locale: 'en_AU',
+      type: 'website',
+    },
   }
 }

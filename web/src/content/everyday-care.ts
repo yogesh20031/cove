@@ -19,7 +19,7 @@ export const CARE_SECTIONS: readonly CareSection[] = [
     title: 'Check-up, scale & clean',
     summary: 'An exam, X-rays if they are due, and a gentle hygiene clean.',
     facts: [
-      { label: 'Fee', value: `from ${money(240)}` },
+      { label: 'Fee', value: `from ${money(2400)}` },
       { label: 'Time', value: 'About 60 minutes' },
       { label: 'Health funds', value: 'HICAPS on the day, so you only pay the gap' },
     ],
@@ -31,7 +31,7 @@ export const CARE_SECTIONS: readonly CareSection[] = [
     title: 'Children’s check-up',
     summary: 'For children and teens, with a parent or carer. A calm first visit, with time for questions.',
     facts: [
-      { label: 'Fee', value: `from ${money(120)}` },
+      { label: 'Fee', value: `from ${money(1200)}` },
       { label: 'Time', value: 'About 30 minutes' },
       { label: 'Rebates', value: 'Ask us about the Child Dental Benefits Schedule' },
     ],

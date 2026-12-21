@@ -28,6 +28,6 @@ export const SMILE_STUDY_COPY = {
   lede: 'Six porcelain veneers, designed from a 3D scan and a trial smile the patient wore before anything was made.',
   demoLabel: 'Illustrative demo',
   demoNote: 'AI-generated smile comparison. Drag the divider to explore the differences.',
-  consentNote: 'Real Cove patient, photos unedited and shared with consent.',
+  consentNote: 'Real Bharosa patient, photos unedited and shared with consent.',
   risk: riskStatement,
 } as const

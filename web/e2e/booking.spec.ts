@@ -51,7 +51,7 @@ test('a check-up shows its own length and fee', async ({ page }) => {
   await page.goto('/book?visit=checkup')
   await expect(summary(page)).toContainText('Your check-up')
   await expect(summary(page)).toContainText('60 minutes')
-  await expect(summary(page)).toContainText('from $240')
+  await expect(summary(page)).toContainText('from Rs\u00a02,400')
 })
 
 test('books by hand, step by step', async ({ page }) => {
@@ -75,8 +75,8 @@ test('books by hand, step by step', async ({ page }) => {
   // Leaving and coming back starts a new booking.
   await page.getByRole('link', { name: 'Back to home' }).click()
   await expect(page.locator('#hero')).toBeVisible()
-  await page.getByRole('banner').getByRole('link', { name: 'Book a consultation' }).click()
-  await expect(page.getByRole('heading', { name: 'Book a visit' })).toBeVisible()
+  await page.getByRole('banner').getByRole('link', { name: 'Book an appointment' }).click()
+  await expect(page.getByRole('heading', { name: 'Book an appointment' })).toBeVisible()
   await expect(heading).toBeHidden()
   await expect(summary(page)).toContainText('Not chosen')
 })
@@ -84,9 +84,9 @@ test('books by hand, step by step', async ({ page }) => {
 test('a slot picked on the home page wins over a half-filled form', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/')
-  await page.getByRole('banner').getByRole('link', { name: 'Book a consultation' }).click()
+  await page.getByRole('banner').getByRole('link', { name: 'Book an appointment' }).click()
   await page.locator('label', { hasText: 'Dental implants' }).click()
-  await page.getByRole('banner').getByRole('link', { name: 'Cove Dental, home' }).click()
+  await page.getByRole('banner').getByRole('link', { name: 'Bharosa Dental Care, home' }).click()
   await page
     .getByRole('link', { name: /^Book \w{3}, \d+ \w+/ })
     .first()
@@ -105,7 +105,7 @@ test('a treatment picked elsewhere replaces the earlier choice and keeps what wa
   await nameField(page).fill('Sam Lee')
   await page.getByRole('banner').getByRole('link', { name: 'Treatments' }).click()
   await page
-    .getByRole('link', { name: 'Book a consultation' })
+    .getByRole('link', { name: 'Book an appointment' })
     .and(page.locator('[href="/book?visit=invisalign"]'))
     .click()
   await expect(summary(page)).toContainText('Invisalign')

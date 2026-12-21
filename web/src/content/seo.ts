@@ -10,50 +10,50 @@ const fee = (slug: TreatmentSlug) => money(TREATMENTS.find((t) => t.slug === slu
 
 export const SEO = {
   home: {
-    title: `Cove Dental · Private dental studio in ${where}`,
+    title: `Bharosa Dental Care · Private dental studio in ${where}`,
     description:
       'Cosmetic and general dentistry by the water in Bondi with Dr Amara Okafor. Veneers, implants, Invisalign, whitening and gentle everyday care.',
   },
   treatments: {
     title: 'Treatments',
-    description: `Veneers, implants, Invisalign, whitening, check-ups and children’s dentistry at Cove Dental, ${where}, with fees shown upfront.`,
+    description: `Veneers, implants, Invisalign, whitening, check-ups and children’s dentistry at Bharosa Dental Care, ${where}, with fees shown upfront.`,
   },
   everydayCare: {
     title: 'Check-ups and everyday care',
-    description: `Check-ups, cleans and children’s dentistry in ${where}. Check-up, scale and clean from ${money(240)}.`,
+    description: `Check-ups, cleans and children’s dentistry in ${where}. Check-up, scale and clean from ${money(2400)}.`,
   },
   emergency: {
     title: 'Dental emergency',
-    description: `In pain? Call Cove Dental, ${where}. ${emergencyPromise()}`,
+    description: `In pain? Call Bharosa Dental Care, ${where}. ${emergencyPromise()}`,
   },
   dentist: {
     title: 'Dr Amara Okafor, dentist',
-    description: `Meet Dr Amara Okafor, the dentist who founded Cove Dental in ${where}. Training, memberships and registration.`,
+    description: `Meet Dr Amara Okafor, the dentist who founded Bharosa Dental Care in ${where}. Training, memberships and registration.`,
   },
   experience: {
     title: 'Your first visit',
     description:
-      'How a first visit to Cove Dental works, from consultation to aftercare, and what we do if you feel nervous.',
+      'How a first visit to Bharosa Dental Care works, from consultation to aftercare, and what we do if you feel nervous.',
   },
   fees: {
     title: 'Fees and health funds',
-    description: `Clear fees at Cove Dental, ${where}. ${money(CONSULTATION.fee)} consultation with a 3D scan, health fund claims on the spot, and payment plans.`,
+    description: `Clear fees at Bharosa Dental Care, ${where}. ${money(CONSULTATION.fee)} consultation with a 3D scan, health fund claims on the spot, and payment plans.`,
   },
   questions: {
     title: 'Questions',
-    description: `Answers about fees, health funds, nerves, emergencies, parking and children at Cove Dental, ${where}.`,
+    description: `Answers about fees, health funds, nerves, emergencies, parking and children at Bharosa Dental Care, ${where}.`,
   },
   visit: {
     title: 'Visit us',
     description: `${PRACTICE.address.line1}, ${where}. Opening hours, parking, transport and how to reach us.`,
   },
   book: {
-    title: 'Book a visit',
-    description: `Book a consultation or a check-up at Cove Dental, ${where}. Choose a time online and we’ll confirm by text.`,
+    title: 'Book an appointment',
+    description: `Book an appointment, whether a consultation or a check-up, at Bharosa Dental Care, ${where}. Choose a time online and we’ll confirm by text.`,
   },
   privacy: {
     title: 'Privacy policy',
-    description: 'How Cove Dental looks after your personal and health information.',
+    description: 'How Bharosa Dental Care looks after your personal and health information.',
   },
   accessibility: {
     title: 'Accessibility',

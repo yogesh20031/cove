@@ -44,7 +44,7 @@ export const TREATMENTS: readonly Treatment[] = [
     description:
       'Thin porcelain shells designed digitally from a 3D scan. You wear a trial smile before anything is made, so the shape is agreed together.',
     fee: {
-      from: 1900,
+      from: 19000,
       unit: 'per tooth',
       priceUnit: 'per tooth',
       includes: 'Designed from a 3D scan, with a trial smile first',
@@ -93,7 +93,7 @@ export const TREATMENTS: readonly Treatment[] = [
     description:
       'A titanium root and a crown matched to your own teeth, to replace one tooth or several. Each implant is planned in 3D before the day of surgery.',
     fee: {
-      from: 5500,
+      from: 55000,
       unit: 'per implant',
       priceUnit: 'per implant',
       includes: 'Implant, abutment and crown',
@@ -142,7 +142,7 @@ export const TREATMENTS: readonly Treatment[] = [
     description:
       'Clear, removable aligners that move your teeth a little at a time. You see a simulation of the planned movement before you start.',
     fee: {
-      from: 6900,
+      from: 69000,
       unit: 'for full treatment',
       priceUnit: 'full treatment',
       includes: 'All aligners, check-ins and retainers',
@@ -191,7 +191,7 @@ export const TREATMENTS: readonly Treatment[] = [
     summary: 'In the chair, or at home with trays made for your teeth.',
     description:
       'In the chair in about 90 minutes, or at home with trays made for your teeth. We check your gums and existing fillings first.',
-    fee: { from: 750, unit: 'in the chair', includes: 'In the chair, or custom trays at home' },
+    fee: { from: 7500, unit: 'in the chair', includes: 'In the chair, or custom trays at home' },
     time: '90 minutes, or 2 weeks at home',
     photo: PHOTOS.whitening,
     focus: 'centre',

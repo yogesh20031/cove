@@ -16,7 +16,7 @@ const studio: readonly FooterItem[] = FOOTER_STUDIO.map((item) => ({ ...item, in
 const contact: readonly FooterItem[] = [
   { label: PRACTICE.phone.display, href: PRACTICE.phone.href, internal: false },
   { label: PRACTICE.email, href: `mailto:${PRACTICE.email}`, internal: false },
-  { label: 'Book a consultation', href: '/book', internal: true },
+  { label: 'Book an appointment', href: '/book', internal: true },
   { label: 'Privacy policy', href: '/privacy', internal: true },
   { label: 'Accessibility', href: '/accessibility', internal: true },
 ]
